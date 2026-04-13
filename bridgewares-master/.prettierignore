@@ -1,0 +1,13 @@
+dist/
+.astro/
+.wrangler/
+node_modules/
+.env
+.env.*
+!.env.example
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+*.config.js
+*.config.mjs
+*.config.ts

@@ -1,0 +1,6 @@
+# Wrangler reads this from the static assets root (dist/client). Patterns are POSIX paths.
+# Hero video is ~25MB; Workers asset upload batches use base64 and the final chunk often fails
+# against API limits. Host the file on R2 / Stream / a CDN and set PUBLIC_HERO_VIDEO_URL at build time.
+/video/website_hero_video.mp4
+# Site and catalogue WebP files are served from R2 (https://assets.bridgewares.com/images/...).
+/images/**

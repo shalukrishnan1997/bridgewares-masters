@@ -1,0 +1,47 @@
+---
+import { ClientRouter } from 'astro:transitions';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <ClientRouter fallback="swap" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <slot name="head" />
+  </head>
+  <body id="top" class="font-sans antialiased bg-stone-50 text-stone-900">
+    <slot />
+
+    <noscript>
+      <style is:global>
+        [data-reveal],
+        [data-reveal-stagger] > * {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+        .animate-fade-in-up,
+        .animate-slide-in-left,
+        .animate-scale-in {
+          opacity: 1 !important;
+        }
+      </style>
+    </noscript>
+
+    <!-- Bundled for production; do not use /src/... URL (404s after build). -->
+    <script>
+      import '../scripts/modern-interactions.js';
+    </script>
+  </body>
+</html>

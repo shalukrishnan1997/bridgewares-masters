@@ -1,0 +1,48 @@
+---
+import '../../styles/global.css';
+import CatalogLayout from '../../layouts/CatalogLayout.astro';
+import CategoryCardGrid from '../../components/react/CategoryCardGrid.tsx';
+import {
+  getCategories,
+  getNavTree,
+  getCategoryCoverImage,
+} from '../../data/catalog/index';
+import { getCatalogImageUrl } from '../../lib/catalog-image-url';
+import { breadcrumbStructuredData } from '../../lib/breadcrumb-jsonld';
+
+const navTree = getNavTree();
+const categories = getCategories();
+const categoryCards = await Promise.all(
+  categories.map(async (cat) => ({
+    href: `/products/${cat.slug}`,
+    title: cat.title,
+    shortDescription: cat.shortDescription,
+    cover: (await getCatalogImageUrl(getCategoryCoverImage(cat), 720)) ?? null,
+  }))
+);
+const title = 'Product catalogue | Bridgewares';
+const description =
+  'Indian rice, spices, pulses, oil seeds, coffee, cereals, dry fruits, dehydrated ingredients, crude drugs, food chemicals, and animal feed — export-grade, specification-led supply for B2B buyers.';
+const ogImage =
+  (categories[0] ? getCategoryCoverImage(categories[0]) : undefined) ??
+  '/images/products/rice/basmati-rice/1121-basmati-rice.webp';
+
+const breadcrumbList = breadcrumbStructuredData(Astro.url.origin, [
+  { name: 'Home', path: '/' },
+  { name: 'Product catalogue', path: '/products' },
+]);
+---
+
+<CatalogLayout {title} {description} image={ogImage} {navTree} {breadcrumbList}>
+  <main class="pt-24 lg:pt-28 pb-20">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <CategoryCardGrid
+        client:visible
+        eyebrow="Commodities"
+        title="Indian agricultural commodities for export"
+        description="Browse our range by category. Each line is offered against agreed specifications — grades, packaging, documentation, and MOQ suited to importers, manufacturers, and private-label programmes."
+        categories={categoryCards}
+      />
+    </div>
+  </main>
+</CatalogLayout>

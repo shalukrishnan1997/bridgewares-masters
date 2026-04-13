@@ -1,0 +1,57 @@
+{
+  "animal-feed": [
+    "Grades and cleanliness parameters agreed per contract — suitable for compound feed, food manufacturing, and export programmes.",
+    "Bulk bags and container loads; private-label packaging discussed by volume.",
+    "Documentation aligned to destination market (commercial invoice, packing list, certificate of origin as applicable)."
+  ],
+  "cereals-flour": [
+    "Milling and grade specifications matched to industrial or retail channel requirements.",
+    "Moisture, foreign matter, and sieve parameters set before shipment.",
+    "Export packing in bulk or consumer-ready formats where volumes support it."
+  ],
+  "coffee": [
+    "Arabica and Robusta lines; roast or green bean programmes by agreement.",
+    "Instant formats (spray-dried, freeze-dried, agglomerated) quoted to spec.",
+    "Sensory and physical quality checkpoints agreed with the buyer before dispatch."
+  ],
+  "dehydrated-products": [
+    "Pieces, powders, and granules with moisture and microbiological targets as agreed.",
+    "Suitable for food manufacturing, seasonings, and industrial formulations.",
+    "Batch traceability and documentation for regulated destinations."
+  ],
+  "dry-fruits": [
+    "Grading by size, colour, and defect tolerances for wholesale and processing.",
+    "Packaging from bulk cartons to retail-ready options by programme.",
+    "Shelf-life and storage parameters communicated per SKU."
+  ],
+  "food-chemicals": [
+    "Food-grade and industrial-adjacent lines supplied to specification and regulatory context.",
+    "COA and technical data sheets shared during the enquiry stage where available.",
+    "MOQ and packaging depend on product class and destination requirements."
+  ],
+  "herbs": [
+    "Crude drug categories — leaves, seeds, roots, and pods — sourced to agreed pharmacopoeial or commercial specs.",
+    "Documentation for regulated markets discussed during qualification.",
+    "Container-scale supply with QC at agreed milestones."
+  ],
+  "oil-seeds": [
+    "Sesame, groundnuts, and allied seeds with oil content and admixture limits as agreed.",
+    "Suitable for crushing, food processing, and export channels.",
+    "Inspection and sampling protocols aligned to buyer requirements."
+  ],
+  "pulses": [
+    "Whole and split pulses with consistent grading, cleaning, and polishing as specified.",
+    "Export-grade presentation for retail, food service, and industrial users.",
+    "Crop year and origin discussed per enquiry."
+  ],
+  "rice": [
+    "Basmati and non-Basmati varieties with length, aroma, and broken-percent parameters agreed in advance.",
+    "Retail, food service, and private-label packing options by volume.",
+    "Agreed moisture and milling standards documented before shipment."
+  ],
+  "spices": [
+    "Whole, ground, and blended spices with mesh, volatile oil, and colour specs as required.",
+    "Steam treatment, grinding, and metal detection per buyer and market rules.",
+    "Batch coding and traceability for food safety programmes."
+  ]
+}

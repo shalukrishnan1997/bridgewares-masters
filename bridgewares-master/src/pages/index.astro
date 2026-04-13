@@ -1,0 +1,438 @@
+---
+import CatalogLayout from '../layouts/CatalogLayout.astro';
+import Hero from '../components/Hero.astro';
+import ContactCTA from '../components/ContactCTA.astro';
+import About from '../components/About.astro';
+import FaqAccordion from '../components/react/FaqAccordion.tsx';
+import TrustMarquee from '../components/react/TrustMarquee.tsx';
+import StatisticsMotion from '../components/react/StatisticsMotion.tsx';
+import ServicesMotionGrid from '../components/react/ServicesMotionGrid.tsx';
+import TestimonialsMarquee from '../components/react/TestimonialsMarquee.tsx';
+import HomeCatalogueGrid from '../components/react/HomeCatalogueGrid.tsx';
+import ExportGlobe from '../components/react/ExportGlobe.tsx';
+import OperationsImageFrame from '../components/react/OperationsImageFrame.tsx';
+import {
+  getCategories,
+  getNavTree,
+  getCategoryCoverImage,
+  getHomeHeroMosaicImages,
+} from '../data/catalog/index';
+import manifest from '../data/catalog/manifest.json';
+import {
+  contactInfoForCta,
+  engagementLinks,
+  mailHref,
+} from '../data/site/contact-info';
+import { exportRegions } from '../data/site/export-regions';
+import { getCatalogImageUrl } from '../lib/catalog-image-url';
+import { publicAssetUrl } from '../lib/public-asset-url';
+import '../styles/global.css';
+
+const navTree = getNavTree();
+const categories = getCategories();
+const productCount = manifest.totals.products;
+const defaultOg = '/images/products/rice/basmati-rice/1121-basmati-rice.webp';
+const homeOgImage =
+  (categories[0] ? getCategoryCoverImage(categories[0]) : undefined) ??
+  defaultOg;
+const heroMosaic = getHomeHeroMosaicImages(categories, 6);
+const heroMosaicUrls = (
+  await Promise.all(heroMosaic.map((p) => getCatalogImageUrl(p, 384)))
+).filter((u): u is string => Boolean(u));
+
+const homeTitle = 'Bridgewares | Indian agro commodities & B2B export';
+const homeDescription =
+  'Export-grade rice, spices, pulses, oil seeds, coffee, cereals, dry fruits, dehydrated products, crude drugs, food chemicals, and animal feed — supplied to specification for importers and brands worldwide.';
+
+const statisticsData = [
+  {
+    icon: 'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
+    value: '25+',
+    label: 'Countries served',
+    description: 'Active trade relationships',
+    delay: '',
+  },
+  {
+    icon: 'M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z',
+    value: '1,000+',
+    label: 'Completed trades',
+    description: 'Documented fulfilment',
+    delay: 'delay-200',
+  },
+  {
+    icon: 'M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
+    value: '$50M+',
+    label: 'Trading volume',
+    description: 'Annual throughput',
+    delay: 'delay-400',
+  },
+  {
+    icon: 'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z',
+    value: '95%',
+    label: 'Client retention',
+    description: 'Long-term partnerships',
+    delay: 'delay-600',
+  },
+];
+
+const servicesData = [
+  {
+    title: 'Bulk export & merchant trading',
+    description:
+      'We align sourcing, specifications, and shipment execution for food-grade agro commodities — from rice and spices to oil seeds, pulses, and industrial ingredients — with documentation suited to your destination market.',
+    icon: 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z',
+    features: [
+      'Specification-led contracts and repeat programmes',
+      'QC checkpoints aligned to agreed parameters',
+      'Competitive pricing through scale and sourcing depth',
+    ],
+  },
+  {
+    title: 'Private label & packaging',
+    description:
+      'Support for private-label programmes, pack sizes, and labelling requirements where volumes and regulations allow — designed for distributors, brands, and industrial buyers.',
+    icon: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z',
+    features: [
+      'Packaging options discussed per SKU and market',
+      'Coordination with compliance and documentation',
+      'Distribution planning with vetted partners',
+    ],
+  },
+  {
+    title: 'Market intelligence',
+    description:
+      'Practical insight on demand trends, regulatory touchpoints, and positioning for agro commodity categories you are sourcing or distributing.',
+    icon: 'M9 2v2H7v2h2v2H7v2h2v2H7v2h2v2H7v2h2v2H7v2h12V2H9zm8 16h-6v-2h6v2zm0-4h-6v-2h6v2zm0-4h-6V8h6v2zm0-4h-6V4h6v2z',
+    features: [
+      'Category and origin-level supply context',
+      'Competitive landscape notes for buyers',
+      'Forecasting support for procurement cycles',
+    ],
+  },
+  {
+    title: 'International trade advisory',
+    description:
+      'Guidance on export–import mechanics, risk awareness, and market entry sequencing for teams expanding their agro ingredient sourcing footprint.',
+    icon: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z',
+    features: [
+      'Regulatory and documentation orientation',
+      'Risk and counterparty awareness',
+      'Practical market entry sequencing',
+    ],
+  },
+  {
+    title: 'Metal scrap sourcing & trade execution',
+    description:
+      'Support for ferrous scrap sourcing programmes with contract discipline, pre-shipment checks, and compliance-oriented documentation for global buyers.',
+    icon: 'M4 6h16v4H4V6zm0 5h16v7H4v-7zm3 2v3h3v-3H7zm7 0v3h3v-3h-3z',
+    features: [
+      'Grade-focused sourcing for HMS and shredded scrap',
+      'Inspection, weight verification, and shipment controls',
+      'Banking and document alignment for international trade',
+    ],
+  },
+];
+
+const testimonialsData = [
+  {
+    quote:
+      'Bridgewares has transformed how we approach international markets. Their expertise saved us months of research and helped us avoid costly mistakes when entering Asian markets.',
+    author: 'James Wilson',
+    role: 'CEO',
+    company: 'NatureFoods Inc.',
+  },
+  {
+    quote:
+      'Documentation and QC discipline on bulk shipments has been consistently strong. Our procurement team trusts the specs we agree up front.',
+    author: 'Elena Marchetti',
+    role: 'Head of sourcing',
+    company: 'Mediterranean Ingredients Srl',
+  },
+  {
+    quote:
+      'Responsive UK and India desks made container programmes straightforward — from samples through to export paperwork.',
+    author: 'Daniel Okonkwo',
+    role: 'Trading director',
+    company: 'West African Foods Ltd',
+  },
+];
+
+const trustMarqueeItems = [
+  'Quality-assured sourcing',
+  'Specification-driven shipments',
+  'Export documentation support',
+  'UK & India coordination',
+  'Private-label programmes',
+  'Container-scale fulfilment',
+];
+
+const homeCategories = await Promise.all(
+  categories.map(async (cat) => ({
+    href: `/products/${cat.slug}`,
+    title: cat.title,
+    shortDescription: cat.shortDescription,
+    cover:
+      (await getCatalogImageUrl(getCategoryCoverImage(cat) ?? null, 720)) ??
+      null,
+  }))
+);
+
+const operationsImageSrc = await getCatalogImageUrl(
+  '/images/products/coffee/coffee-beans/arabica-plantation.webp',
+  800
+);
+const testimonialHighlightSrc = await getCatalogImageUrl(
+  '/images/products/pulses/whole-pulses/chick-peas.webp',
+  640
+);
+const contactBackdropSrc = await getCatalogImageUrl(
+  '/images/products/spices/whole-spices/turmeric.webp',
+  1920
+);
+
+const exportStripImages: { path: string; alt: string }[] = [
+  {
+    path: '/images/products/rice/non-basmati-rice/sona-masoori-rice.webp',
+    alt: 'Sona Masoori rice — non-basmati export example from the catalogue',
+  },
+  {
+    path: '/images/products/spices/powdered-spices/red-chilli-powder.webp',
+    alt: 'Red chilli powder — example powdered spice for export',
+  },
+  {
+    path: '/images/products/oil-seeds/sesame-seeds/hulled-sesame.webp',
+    alt: 'Hulled sesame seeds — oil seed export example',
+  },
+  {
+    path: '/images/products/dry-fruits/raisins/golden-raisins.webp',
+    alt: 'Golden raisins — dry fruit export example',
+  },
+];
+
+const faqItems = [
+  {
+    question: 'What agricultural products do you supply?',
+    answer:
+      'We maintain a broad catalogue spanning Indian rice, coffee, spices, oil seeds, pulses, cereals and flour, dry fruits, dehydrated products, crude drugs, food chemicals, and animal feed — each offered against agreed specifications.',
+  },
+  {
+    question: 'Who do you work with?',
+    answer:
+      'We work with B2B buyers: importers, distributors, manufacturers, and private-label owners who need dependable bulk supply and clear documentation.',
+  },
+  {
+    question: 'What are typical minimum order quantities?',
+    answer:
+      'MOQs depend on product, grade, and packaging. Many programmes are quoted on a per-container basis; share your destination and specs for an exact figure.',
+    links: [{ href: '/export-logistics', label: 'Export & logistics' }],
+  },
+  {
+    question: 'Do you support private labelling?',
+    answer:
+      'Yes, where volumes and regulations allow. Packaging, labelling, and documentation are agreed during the enquiry stage.',
+    links: [{ href: '/export-logistics', label: 'Export & logistics' }],
+  },
+  {
+    question: 'What certifications apply to your export programmes?',
+    answer:
+      'Typical documentation families include food safety management, Indian export registrations, and market-specific religious or quality schemes — confirmed per product and destination when you enquire.',
+    links: [{ href: '/certifications', label: 'Certifications overview' }],
+  },
+  {
+    question: 'How do I request pricing?',
+    answer:
+      'Use the request form or email info@bridgewares.com with product, quantity, destination, and preferred packaging. Our UK and India desks reply with next steps.',
+    links: [
+      { href: '/request-quote', label: 'Request a quote' },
+      { href: '/certifications', label: 'Certifications' },
+    ],
+  },
+];
+---
+
+<CatalogLayout
+  title={homeTitle}
+  description={homeDescription}
+  image={homeOgImage}
+  keywords={[
+    'Indian rice export',
+    'bulk spices',
+    'agro commodities India',
+    'B2B food ingredients',
+    'Bridgewares',
+  ]}
+  navTree={navTree}
+>
+  <Hero
+    title="Global sourcing of agro and metal commodities, built on specifications and reliability"
+    subtitle="Bridgewares · B2B · Export focus"
+    primaryButton="View product catalogue"
+    primaryHref="/products"
+    secondaryButton="Request a quote"
+    secondaryHref="/request-quote"
+    videoUrl="/video/website_hero_video.mp4"
+    intro="We deliver premium Indian agricultural products and ferrous scrap materials through a disciplined, specification-led approach — ensuring quality, compliance, and seamless export execution for global buyers."
+    bullets={[
+      'Container-scale programmes with consistent grading and QC',
+      'Private-label and custom packaging where volumes allow',
+      'UK and India desks for responsive export coordination',
+    ]}
+    mosaicImages={heroMosaicUrls}
+  />
+
+  <main class="pt-0">
+    <TrustMarquee client:visible items={trustMarqueeItems} />
+
+    <StatisticsMotion client:load statistics={statisticsData} />
+
+    <HomeCatalogueGrid
+      client:visible
+      productCount={productCount}
+      categories={homeCategories}
+    />
+
+    <About />
+
+    <ServicesMotionGrid client:visible services={servicesData} />
+
+    <section
+      class="relative overflow-hidden border-y border-teal-900/25 bg-gradient-to-br from-stone-950 via-teal-950 to-stone-950 py-20 text-stone-100"
+    >
+      <div
+        class="pointer-events-none absolute inset-0 opacity-[0.07]"
+        style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.9) 1px, transparent 0); background-size: 20px 20px;"
+        aria-hidden="true"
+      >
+      </div>
+      <div
+        class="pointer-events-none absolute -top-20 right-1/4 h-72 w-72 rounded-full bg-teal-500/20 blur-3xl"
+        aria-hidden="true"
+      >
+      </div>
+      <div
+        class="pointer-events-none absolute bottom-0 left-0 h-56 w-56 rounded-full bg-stone-800/40 blur-3xl"
+        aria-hidden="true"
+      >
+      </div>
+      <div class="relative container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        {
+          operationsImageSrc ? (
+            <OperationsImageFrame
+              client:visible
+              src={operationsImageSrc}
+              alt="Arabica coffee — example export commodity from the Bridgewares range"
+            />
+          ) : null
+        }
+        <div class="mx-auto mt-10 max-w-3xl text-center" data-reveal>
+          <p
+            class="text-xs font-semibold uppercase tracking-wider text-teal-300"
+          >
+            Operations
+          </p>
+          <p class="mt-4 font-display text-2xl text-white md:text-3xl">
+            UK &amp; India desks · Specification-led fulfilment · Long-term B2B
+            partnerships
+          </p>
+          <p class="mt-4 text-stone-300 leading-relaxed">
+            Bridgewares combines export coordination from the United Kingdom
+            with sourcing depth in India, so your programme stays aligned from
+            enquiry through shipment documentation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-white" id="export-reach">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div data-reveal class="lg:text-left">
+          <h2
+            class="text-center font-display text-3xl font-normal text-stone-900 md:text-4xl lg:text-left"
+          >
+            Export reach
+          </h2>
+          <p
+            class="mx-auto mt-3 max-w-2xl text-center text-stone-600 lg:mx-0 lg:text-left"
+          >
+            We support buyers across major consumption regions — subject to
+            product, specification, and regulatory fit.
+          </p>
+        </div>
+        <div class="mt-12 grid gap-12 lg:grid-cols-2 lg:items-center">
+          <div class="grid gap-6 sm:grid-cols-2" data-reveal-stagger>
+            {
+              exportRegions.map((r) => (
+                <div class="rounded-2xl border border-stone-200 bg-stone-50/80 p-6 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-teal-800/25 hover:shadow-md">
+                  <h3 class="font-display text-lg text-teal-900">{r.name}</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-stone-600">
+                    {r.places}
+                  </p>
+                </div>
+              ))
+            }
+          </div>
+          <div
+            class="flex min-h-[280px] justify-center lg:min-h-[360px] lg:justify-end"
+            data-reveal
+          >
+            <ExportGlobe client:visible size="section" />
+          </div>
+        </div>
+        <div
+          class="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4"
+          data-reveal-stagger
+          aria-hidden="true"
+        >
+          {
+            exportStripImages.map(({ path, alt }) => (
+              <img
+                src={publicAssetUrl(path)}
+                alt={alt}
+                width="480"
+                height="480"
+                class="aspect-square w-full rounded-xl border border-stone-200 bg-stone-100 object-contain"
+                loading="lazy"
+                decoding="async"
+              />
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-stone-50" id="faq">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h2
+          class="text-center font-display text-3xl font-normal text-stone-900 md:text-4xl"
+        >
+          Frequently asked questions
+        </h2>
+        <p class="mx-auto mt-3 max-w-xl text-center text-stone-600">
+          B2B export basics — contact us for product-specific detail.
+        </p>
+        <div class="mt-12">
+          <FaqAccordion client:visible items={faqItems} />
+        </div>
+      </div>
+    </section>
+
+    <TestimonialsMarquee
+      client:visible
+      testimonials={testimonialsData}
+      highlightImage={testimonialHighlightSrc}
+      highlightImageAlt="Chick peas — example pulse from the Bridgewares export catalogue"
+    />
+
+    <div class="mt-0">
+      <ContactCTA
+        contactInfo={contactInfoForCta}
+        engagementOptions={engagementLinks}
+        primaryButton="Request a quote"
+        primaryHref="/request-quote"
+        secondaryButton="Email the team"
+        secondaryHref={mailHref}
+        backdropImage={contactBackdropSrc}
+      />
+    </div>
+  </main>
+</CatalogLayout>

@@ -1,0 +1,161 @@
+---
+import Button from './ui/Button.astro';
+import HeroShimmerPill from './react/HeroShimmerPill.tsx';
+import HeroRightColumn from './react/HeroRightColumn.tsx';
+import { publicAssetUrl } from '@/lib/public-asset-url';
+
+interface Props {
+  title?: string;
+  subtitle?: string;
+  primaryButton?: string;
+  secondaryButton?: string;
+  primaryHref?: string;
+  secondaryHref?: string;
+  videoUrl?: string;
+  intro?: string;
+  bullets?: string[];
+  /** Local product WebP paths (e.g. from catalogue) shown as a small grid beside the value prop */
+  mosaicImages?: string[];
+}
+
+const {
+  title = 'Transform Your Digital Vision Into Reality',
+  subtitle = 'Building the Future of Digital',
+  primaryButton = 'Get Started',
+  secondaryButton = 'Watch Demo',
+  primaryHref,
+  secondaryHref,
+  videoUrl = '/video/website_hero_video.mp4',
+  intro = 'Bridgewares connects businesses across continents, specializing in the import and export of premium food products, agro-commodities, and essential goods.',
+  bullets = [
+    'Reliable sourcing and seamless distribution worldwide',
+    'Expert guidance through international regulations',
+    'Network spanning five continents with local expertise',
+  ],
+  mosaicImages = [],
+} = Astro.props;
+
+const heroVideoFromEnv = import.meta.env.PUBLIC_HERO_VIDEO_URL;
+const heroVideoEnv =
+  typeof heroVideoFromEnv === 'string' ? heroVideoFromEnv.trim() : '';
+// Production builds exclude the large MP4 from Worker assets (see public/.assetsignore).
+// Prefer PUBLIC_HERO_VIDEO_URL at build time; otherwise use the same R2 path as pnpm r2:sync (publicAssetUrl).
+const resolvedVideoUrl = heroVideoEnv
+  ? heroVideoEnv
+  : import.meta.env.DEV
+    ? videoUrl
+    : publicAssetUrl('/video/website_hero_video.mp4');
+---
+
+<section
+  class="hero-section relative flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-br from-stone-950 via-teal-950 to-stone-950"
+  id="home"
+>
+  {
+    resolvedVideoUrl && (
+      <div class="absolute inset-0 h-full w-full">
+        <video
+          class="h-full w-full object-cover opacity-25"
+          autoplay
+          muted
+          loop
+          playsinline
+        >
+          <source src={resolvedVideoUrl} type="video/mp4" />
+        </video>
+        <div class="absolute inset-0 bg-gradient-to-b from-stone-950/70 via-teal-950/75 to-stone-950/90" />
+      </div>
+    )
+  }
+
+  <div
+    class="pointer-events-none absolute inset-0 opacity-[0.06]"
+    style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.85) 1px, transparent 0); background-size: 22px 22px;"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div
+    class="pointer-events-none absolute inset-0 overflow-hidden"
+    aria-hidden="true"
+  >
+    <div
+      class="absolute left-1/4 top-1/4 h-72 w-72 rounded-full bg-teal-600/10 blur-3xl"
+    >
+    </div>
+    <div
+      class="absolute bottom-1/4 right-1/4 h-80 w-80 rounded-full bg-teal-800/10 blur-3xl"
+    >
+    </div>
+  </div>
+
+  <div class="relative z-10 container mx-auto px-4 py-24 sm:px-6 lg:px-8">
+    <div
+      class="mx-auto grid min-h-[78vh] max-w-7xl grid-cols-1 items-center gap-14 lg:grid-cols-2 lg:gap-16"
+    >
+      <div class="space-y-8 text-left">
+        <HeroShimmerPill client:visible>{subtitle}</HeroShimmerPill>
+
+        <h1
+          class="animate-fade-in-up font-display text-4xl font-normal leading-[1.12] tracking-tight text-white delay-100 sm:text-5xl md:text-6xl lg:text-[3.35rem] xl:text-7xl"
+        >
+          {title}
+        </h1>
+
+        <div class="animate-fade-in-up space-y-5 delay-200">
+          <p class="max-w-xl text-lg leading-relaxed text-stone-300 md:text-xl">
+            {intro}
+          </p>
+          <ul class="max-w-xl space-y-2 text-stone-400">
+            {
+              bullets.map((b) => (
+                <li class="flex gap-3 text-sm md:text-base">
+                  <span
+                    class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-400"
+                    aria-hidden="true"
+                  />
+                  <span>{b}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <div
+          class="animate-fade-in-up flex flex-col gap-4 delay-300 sm:flex-row sm:items-center"
+        >
+          <Button
+            variant="primary"
+            size="lg"
+            color="teal"
+            href={primaryHref}
+            iconRight="M13 7l5 5m0 0l-5 5m5-5H6"
+          >
+            {primaryButton}
+          </Button>
+          <a
+            href={secondaryHref ?? '/request-quote'}
+            class="inline-flex items-center justify-center rounded-full border-2 border-white/35 px-8 py-4 text-base font-semibold text-white transition hover:border-white/55 hover:bg-white/10"
+          >
+            {secondaryButton}
+          </a>
+        </div>
+      </div>
+
+      <div class="relative animate-fade-in-up delay-500">
+        <HeroRightColumn client:visible mosaicImages={mosaicImages} />
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="absolute bottom-8 left-1/2 hidden -translate-x-1/2 md:block"
+    aria-hidden="true"
+  >
+    <div
+      class="flex h-10 w-6 justify-center rounded-full border-2 border-white/25"
+    >
+      <div class="mt-2 h-2 w-0.5 animate-pulse rounded-full bg-white/50"></div>
+    </div>
+  </div>
+</section>

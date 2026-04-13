@@ -1,0 +1,86 @@
+---
+import CatalogImage from '@/components/catalog/CatalogImage.astro';
+
+const aboutCatalogPath =
+  '/images/products/rice/basmati-rice/1121-basmati-rice.webp';
+---
+
+<section class="py-20 bg-stone-50 border-y border-stone-200" id="about">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div data-reveal>
+        <div
+          class="inline-flex items-center px-4 py-2 mb-6 text-xs font-semibold uppercase tracking-wider text-teal-800 bg-teal-50 rounded-full border border-teal-100"
+        >
+          About us
+        </div>
+        <h2
+          class="font-display text-4xl md:text-5xl font-normal text-stone-900 mb-6"
+        >
+          Who we are
+        </h2>
+        <p class="text-xl text-stone-600 mb-8 leading-relaxed">
+          Bridgewares is a merchant export and international trading company
+          focused on food-grade agro commodities and related ingredients. Since
+          2012 we have grown from regional trading into a multi-market business
+          with coordination across the United Kingdom and India.
+        </p>
+        <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+          We work with farmers, processors, and manufacturers to place Indian
+          rice, spices, pulses, oil seeds, coffee, cereals, dry fruits, and
+          adjacent lines into wholesale, industrial, and private-label channels
+          worldwide — with clear specifications, documentation, and execution
+          discipline.
+        </p>
+        <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+          Our network spans Asia, Africa, the Middle East, Europe, and the
+          Americas. We combine global reach with on-the-ground sourcing and
+          export coordination so repeat programmes stay consistent shipment
+          after shipment.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a
+            href="/about"
+            class="inline-flex items-center px-6 py-3 border-2 border-teal-900 text-teal-900 font-semibold rounded-xl hover:bg-teal-50 transition-colors duration-300"
+          >
+            Full about page
+          </a>
+          <a
+            href="/products"
+            class="inline-flex items-center px-6 py-3 bg-teal-900 text-white font-semibold rounded-xl hover:bg-teal-800 transition-colors duration-300"
+          >
+            Explore the catalogue
+            <svg
+              class="w-5 h-5 ml-2"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="relative" data-reveal>
+        <div
+          class="rounded-2xl overflow-hidden border border-stone-200 bg-stone-100 shadow-lg"
+        >
+          <CatalogImage
+            catalogPath={aboutCatalogPath}
+            alt="Indian Basmati rice — export-grade commodity from the Bridgewares catalogue"
+            widths={[640, 960]}
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            class="aspect-square w-full object-contain"
+            loading="lazy"
+            width={960}
+            height={960}
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

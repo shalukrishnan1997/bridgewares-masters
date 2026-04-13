@@ -1,0 +1,92 @@
+---
+import '../../../../styles/global.css';
+import CatalogLayout from '../../../../layouts/CatalogLayout.astro';
+import Breadcrumbs from '../../../../components/catalog/Breadcrumbs.astro';
+import ProductCard from '../../../../components/catalog/ProductCard.astro';
+import ProductFilter from '../../../../components/react/ProductFilter.tsx';
+import SubcategoryIntro from '../../../../components/react/SubcategoryIntro.tsx';
+import {
+  getCategories,
+  getNavTree,
+  breadcrumbsForSubcategory,
+  getSubcategoryCoverImage,
+} from '../../../../data/catalog/index';
+import { getCatalogImageUrl } from '../../../../lib/catalog-image-url';
+import { breadcrumbStructuredData } from '../../../../lib/breadcrumb-jsonld';
+
+export function getStaticPaths() {
+  const paths: { params: { category: string; subcategory: string } }[] = [];
+  for (const cat of getCategories()) {
+    for (const sub of cat.subcategories) {
+      paths.push({ params: { category: cat.slug, subcategory: sub.slug } });
+    }
+  }
+  return paths;
+}
+
+const { category: categorySlug, subcategory: subSlug } = Astro.params;
+const cat = getCategories().find((c) => c.slug === categorySlug);
+const sub = cat?.subcategories.find((s) => s.slug === subSlug);
+if (!cat || !sub) return Astro.redirect('/products');
+
+const navTree = getNavTree();
+const title = `${sub.title} | ${cat.title} | Bridgewares`;
+const description = sub.shortDescription;
+const crumbs = breadcrumbsForSubcategory(cat, sub);
+
+const filterItems = await Promise.all(
+  sub.products.map(async (p) => ({
+    href: `/products/${cat.slug}/${sub.slug}/${p.slug}`,
+    title: p.title,
+    description: p.shortDescription,
+    image: await getCatalogImageUrl(p.image, 640),
+  }))
+);
+
+const useFilter = sub.products.length > 10;
+const ogImage = getSubcategoryCoverImage(sub);
+
+const breadcrumbList = breadcrumbStructuredData(
+  Astro.url.origin,
+  crumbs.map((c) => ({ name: c.label, path: c.href }))
+);
+
+const quoteQs = new URLSearchParams({
+  product: `${sub.title} (${cat.title})`,
+}).toString();
+const quoteHref = `/request-quote?${quoteQs}`;
+---
+
+<CatalogLayout {title} {description} image={ogImage} {navTree} {breadcrumbList}>
+  <main class="pt-24 lg:pt-28 pb-20">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumbs items={crumbs} />
+      <SubcategoryIntro
+        client:visible
+        title={sub.title}
+        description={sub.longDescription}
+        quoteHref={quoteHref}
+      />
+
+      {
+        useFilter ? (
+          <ProductFilter client:visible products={filterItems} />
+        ) : (
+          <div
+            class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+            data-reveal-stagger
+          >
+            {sub.products.map((p) => (
+              <ProductCard
+                href={`/products/${cat.slug}/${sub.slug}/${p.slug}`}
+                title={p.title}
+                description={p.shortDescription}
+                image={p.image}
+              />
+            ))}
+          </div>
+        )
+      }
+    </div>
+  </main>
+</CatalogLayout>

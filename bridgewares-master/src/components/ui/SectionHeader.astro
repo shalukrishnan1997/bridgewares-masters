@@ -1,0 +1,86 @@
+---
+import Badge from './Badge.astro';
+
+interface Props {
+  badge?: string;
+  title: string;
+  subtitle?: string;
+  badgeVariant?: 'primary' | 'secondary' | 'success' | 'warning' | 'info';
+  alignment?: 'left' | 'center' | 'right';
+  titleLevel?: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
+  className?: string;
+  titleClassName?: string;
+  subtitleClassName?: string;
+  maxWidth?: string;
+  titleId?: string;
+}
+
+const {
+  badge,
+  title,
+  subtitle,
+  badgeVariant = 'primary',
+  alignment = 'center',
+  titleLevel = 'h2',
+  className = '',
+  titleClassName = '',
+  subtitleClassName = '',
+  maxWidth = 'max-w-4xl',
+  titleId,
+} = Astro.props;
+
+// Define alignment classes
+const alignmentClasses = {
+  left: 'text-left',
+  center: 'text-center',
+  right: 'text-right',
+};
+
+// Define title classes based on level
+const titleClasses = {
+  h1: 'text-5xl md:text-6xl font-display font-normal text-stone-900 tracking-tight',
+  h2: 'text-4xl md:text-5xl font-display font-normal text-stone-900 tracking-tight',
+  h3: 'text-3xl md:text-4xl font-display font-normal text-stone-900 tracking-tight',
+  h4: 'text-2xl md:text-3xl font-display font-normal text-stone-900 tracking-tight',
+  h5: 'text-xl md:text-2xl font-display font-normal text-stone-900 tracking-tight',
+  h6: 'text-lg md:text-xl font-display font-normal text-stone-900 tracking-tight',
+};
+
+const sectionClasses = `
+  ${alignmentClasses[alignment]}
+  ${alignment === 'center' ? 'mx-auto' : ''}
+  ${maxWidth}
+  ${className}
+`.trim();
+
+const TitleTag = titleLevel;
+---
+
+<div class={sectionClasses}>
+  {
+    badge && (
+      <div
+        class={`mb-6 ${alignment === 'center' ? 'flex justify-center' : alignment === 'right' ? 'flex justify-end' : 'flex justify-start'}`}
+      >
+        <Badge variant={badgeVariant}>{badge}</Badge>
+      </div>
+    )
+  }
+
+  <TitleTag
+    class={`mb-6 ${titleClasses[titleLevel]} ${titleClassName}`}
+    id={titleId}
+  >
+    {title}
+  </TitleTag>
+
+  {
+    subtitle && (
+      <p
+        class={`text-lg md:text-xl text-stone-600 leading-relaxed ${subtitleClassName}`}
+      >
+        {subtitle}
+      </p>
+    )
+  }
+</div>

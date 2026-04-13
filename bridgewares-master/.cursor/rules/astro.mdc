@@ -1,0 +1,18 @@
+---
+description: Astro pages, layouts, and static-first patterns
+globs: "**/*.astro"
+alwaysApply: false
+---
+
+# Astro conventions
+
+- Prefer **static HTML** from `.astro` files; add React (or other UI frameworks) only where the page needs client state, events, or browser APIs.
+- Import UI islands from `src/components/react/` or `src/components/ui/` and hydrate explicitly:
+  - `client:load` — needed immediately (primary CTA, critical UI).
+  - `client:idle` — after main thread settles.
+  - `client:visible` — when scrolled into view (lists, below-the-fold widgets).
+  - `client:only="react"` — when SSR is impossible or harmful; use sparingly.
+- Use the **Astro** frontmatter (`---`) for server-side data fetching and props; keep heavy work server-side.
+- Use normal HTML elements in `.astro` when there is no framework benefit; reserve components for reuse or interactivity.
+- SEO: meaningful titles/meta, semantic landmarks; sitemap via `@astrojs/sitemap` (configured in `astro.config.mjs`).
+- Third-party scripts: prefer **Partytown** when appropriate instead of blocking the main thread.

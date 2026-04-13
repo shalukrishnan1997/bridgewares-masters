@@ -1,0 +1,61 @@
+---
+import CatalogLayout from '../layouts/CatalogLayout.astro';
+import { getNavTree } from '../data/catalog/index';
+import { breadcrumbStructuredData } from '../lib/breadcrumb-jsonld';
+import '../styles/global.css';
+
+const navTree = getNavTree();
+const title = 'Privacy policy | Bridgewares';
+const description =
+  'How Bridgewares handles information you provide when you contact us or browse this website.';
+
+const breadcrumbList = breadcrumbStructuredData(Astro.url.origin, [
+  { name: 'Home', path: '/' },
+  { name: 'Privacy policy', path: '/privacy' },
+]);
+---
+
+<CatalogLayout {title} {description} {navTree} {breadcrumbList}>
+  <main class="border-b border-stone-200 bg-white pb-20 pt-24 lg:pt-28">
+    <div class="container mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <h1 class="font-display text-4xl font-normal text-stone-900">
+        Privacy policy
+      </h1>
+      <p class="mt-2 text-sm text-stone-500">Last updated April 2026</p>
+      <div class="mt-10 space-y-6 text-stone-600 leading-relaxed">
+        <p>
+          Bridgewares (&ldquo;we&rdquo;) respects your privacy. This policy
+          describes how we handle information when you use bridgewares.com or
+          contact us by email or phone.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">
+          Information we collect
+        </h2>
+        <p>
+          We may collect your name, company, email address, phone number, and
+          any details you include in an enquiry — only what you voluntarily
+          provide for a business purpose.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">How we use it</h2>
+        <p>
+          We use this information to respond to quotes, manage export and
+          trading relationships, and comply with legal obligations. We do not
+          sell your personal data.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">Retention</h2>
+        <p>
+          We retain business correspondence as needed for contracts, compliance,
+          and dispute resolution, then delete or anonymise it when no longer
+          required.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">Contact</h2>
+        <p>
+          For privacy questions, email <a
+            class="font-medium text-teal-800 underline"
+            href="mailto:info@bridgewares.com">info@bridgewares.com</a
+          >.
+        </p>
+      </div>
+    </div>
+  </main>
+</CatalogLayout>

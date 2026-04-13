@@ -1,0 +1,57 @@
+---
+import CatalogLayout from '../layouts/CatalogLayout.astro';
+import { getNavTree } from '../data/catalog/index';
+import { breadcrumbStructuredData } from '../lib/breadcrumb-jsonld';
+import '../styles/global.css';
+
+const navTree = getNavTree();
+const title = 'Terms of use | Bridgewares';
+const description =
+  'Terms governing use of the Bridgewares website and informational content. Commercial terms are set in separate contracts.';
+
+const breadcrumbList = breadcrumbStructuredData(Astro.url.origin, [
+  { name: 'Home', path: '/' },
+  { name: 'Terms of use', path: '/terms' },
+]);
+---
+
+<CatalogLayout {title} {description} {navTree} {breadcrumbList}>
+  <main class="border-b border-stone-200 bg-white pb-20 pt-24 lg:pt-28">
+    <div class="container mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <h1 class="font-display text-4xl font-normal text-stone-900">
+        Terms of use
+      </h1>
+      <p class="mt-2 text-sm text-stone-500">Last updated April 2026</p>
+      <div class="mt-10 space-y-6 text-stone-600 leading-relaxed">
+        <p>
+          This website is provided for information about Bridgewares&rsquo; B2B
+          export and trading services. By using the site, you agree to these
+          terms.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">No offer</h2>
+        <p>
+          Content on this site is not an offer to sell or a binding quotation.
+          Prices, availability, and specifications are confirmed only in written
+          agreements or formal quotes.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">Accuracy</h2>
+        <p>
+          We aim to keep product and service descriptions accurate but do not
+          warrant that the site is error-free or complete. Always confirm
+          critical details with our team.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">Limitation</h2>
+        <p>
+          To the extent permitted by law, Bridgewares is not liable for indirect
+          or consequential loss arising from use of this website.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">Governing law</h2>
+        <p>
+          These terms are governed by the laws applicable to Bridgewares&rsquo;
+          operating entities; disputes are subject to the courts having
+          jurisdiction as agreed in your supply contract, where one exists.
+        </p>
+      </div>
+    </div>
+  </main>
+</CatalogLayout>

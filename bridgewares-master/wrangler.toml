@@ -1,0 +1,30 @@
+# Astro 6 + @astrojs/cloudflare — production is a Cloudflare Worker + static assets.
+# After `pnpm run build`: `pnpm run deploy` (or GitHub Actions / Workers Builds).
+#
+# [vars] below are non-secret Worker bindings (also visible in dashboard).
+# Secrets must use `wrangler secret put NAME` or Dashboard → Variables → Encrypt.
+# https://docs.astro.build/en/guides/integrations-guide/cloudflare/
+
+name = "bridgewares"
+compatibility_date = "2025-04-01"
+
+[vars]
+# Verified sender in Resend (must match a verified domain in Resend).
+QUOTE_FROM_EMAIL = "Bridgewares <info@bridgewares.com>"
+# RFQ delivery inbox (see DEFAULT_TO in src/pages/api/quote.ts).
+QUOTE_TO_EMAIL = "info@bridgewares.com"
+# Canonical URL (matches astro.config site; optional for any code using import.meta.env.PUBLIC_SITE_URL).
+PUBLIC_SITE_URL = "https://bridgewares.com"
+# Turnstile site key (public; widget). Inlined into the client bundle at `pnpm build` via PUBLIC_TURNSTILE_SITE_KEY.
+# If you use Cloudflare Workers Builds (dashboard) instead of GitHub Actions, add the same var under Build variables,
+# or rely on src/lib/turnstile-public.ts default (kept in sync with this value).
+PUBLIC_TURNSTILE_SITE_KEY = "0x4AAAAAAC3lAw8R6fPp5a7z"
+# Hero background video: set at build time (e.g. https://assets.bridgewares.com/video/website_hero_video.mp4). Excluded from Worker assets (public/.assetsignore).
+# PUBLIC_HERO_VIDEO_URL = "https://assets.bridgewares.com/video/website_hero_video.mp4"
+# WebP catalogue/site images: served from R2 custom domain (default baked into build; optional override):
+# PUBLIC_ASSETS_BASE_URL = "https://assets.bridgewares.com"
+# Upload local WebP + public/video MP4 to bucket `bridgewares`: pnpm r2:sync (see scripts/sync-r2-assets.mjs).
+
+# --- Secrets (do not put values here; use dashboard or CLI) ---
+#   wrangler secret put RESEND_API_KEY
+#   wrangler secret put TURNSTILE_SECRET_KEY

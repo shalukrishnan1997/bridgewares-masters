@@ -1,0 +1,238 @@
+---
+interface Props {
+  variant?: 'primary' | 'secondary' | 'outline' | 'ghost' | 'link';
+  size?: 'xs' | 'sm' | 'md' | 'lg' | 'xl';
+  color?: 'teal' | 'blue' | 'green' | 'purple' | 'yellow' | 'red' | 'gray';
+  fullWidth?: boolean;
+  disabled?: boolean;
+  loading?: boolean;
+  iconLeft?: string;
+  iconRight?: string;
+  href?: string;
+  target?: string;
+  className?: string;
+  animation?: string;
+}
+
+const {
+  variant = 'primary',
+  size = 'md',
+  color = 'teal',
+  fullWidth = false,
+  disabled = false,
+  loading = false,
+  iconLeft,
+  iconRight,
+  href,
+  target,
+  className = '',
+  animation = '',
+} = Astro.props as Props;
+
+// Define variant classes
+const variantClasses = {
+  primary: {
+    teal: 'bg-teal-900 hover:bg-teal-800 text-white shadow-md hover:shadow-lg rounded-full',
+    blue: 'bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-xl rounded-lg',
+    green:
+      'bg-green-600 hover:bg-green-700 text-white shadow-lg hover:shadow-xl rounded-lg',
+    purple:
+      'bg-purple-600 hover:bg-purple-700 text-white shadow-lg hover:shadow-xl rounded-lg',
+    yellow:
+      'bg-yellow-600 hover:bg-yellow-700 text-white shadow-lg hover:shadow-xl rounded-lg',
+    red: 'bg-red-600 hover:bg-red-700 text-white shadow-lg hover:shadow-xl rounded-lg',
+    gray: 'bg-gray-600 hover:bg-gray-700 text-white shadow-lg hover:shadow-xl rounded-lg',
+  },
+  secondary: {
+    teal: 'bg-teal-50 hover:bg-teal-100 text-teal-900 border border-teal-200 rounded-full',
+    blue: 'bg-blue-100 hover:bg-blue-200 text-blue-700 border border-blue-200 rounded-lg',
+    green:
+      'bg-green-100 hover:bg-green-200 text-green-700 border border-green-200 rounded-lg',
+    purple:
+      'bg-purple-100 hover:bg-purple-200 text-purple-700 border border-purple-200 rounded-lg',
+    yellow:
+      'bg-yellow-100 hover:bg-yellow-200 text-yellow-700 border border-yellow-200 rounded-lg',
+    red: 'bg-red-100 hover:bg-red-200 text-red-700 border border-red-200 rounded-lg',
+    gray: 'bg-gray-100 hover:bg-gray-200 text-gray-700 border border-gray-200 rounded-lg',
+  },
+  outline: {
+    teal: 'border-2 border-teal-900 text-teal-900 hover:bg-teal-900 hover:text-white rounded-full',
+    blue: 'border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white rounded-lg',
+    green:
+      'border-2 border-green-600 text-green-600 hover:bg-green-600 hover:text-white rounded-lg',
+    purple:
+      'border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white rounded-lg',
+    yellow:
+      'border-2 border-yellow-600 text-yellow-600 hover:bg-yellow-600 hover:text-white rounded-lg',
+    red: 'border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white rounded-lg',
+    gray: 'border-2 border-gray-600 text-gray-600 hover:bg-gray-600 hover:text-white rounded-lg',
+  },
+  ghost: {
+    teal: 'text-teal-800 hover:bg-teal-50 rounded-lg',
+    blue: 'text-blue-600 hover:bg-blue-100 rounded-lg',
+    green: 'text-green-600 hover:bg-green-100 rounded-lg',
+    purple: 'text-purple-600 hover:bg-purple-100 rounded-lg',
+    yellow: 'text-yellow-600 hover:bg-yellow-100 rounded-lg',
+    red: 'text-red-600 hover:bg-red-100 rounded-lg',
+    gray: 'text-gray-600 hover:bg-gray-100 rounded-lg',
+  },
+  link: {
+    teal: 'text-teal-800 hover:text-teal-950 underline underline-offset-2',
+    blue: 'text-blue-600 hover:text-blue-700 underline underline-offset-2',
+    green: 'text-green-600 hover:text-green-700 underline underline-offset-2',
+    purple:
+      'text-purple-600 hover:text-purple-700 underline underline-offset-2',
+    yellow:
+      'text-yellow-600 hover:text-yellow-700 underline underline-offset-2',
+    red: 'text-red-600 hover:text-red-700 underline underline-offset-2',
+    gray: 'text-gray-600 hover:text-gray-700 underline underline-offset-2',
+  },
+};
+
+// Define size classes
+const sizeClasses = {
+  xs: 'px-3 py-2 text-sm',
+  sm: 'px-4 py-2 text-sm',
+  md: 'px-6 py-3 text-base',
+  lg: 'px-8 py-4 text-lg',
+  xl: 'px-10 py-5 text-xl',
+};
+
+// Define icon size based on button size
+const iconSizes = {
+  xs: 'w-4 h-4',
+  sm: 'w-4 h-4',
+  md: 'w-5 h-5',
+  lg: 'w-6 h-6',
+  xl: 'w-7 h-7',
+};
+
+// Build button classes
+const buttonClasses = `
+  inline-flex items-center justify-center font-semibold
+  transition-all duration-200 focus:outline-none focus-visible:ring-4 focus-visible:ring-opacity-25 focus-visible:ring-teal-600/30
+  ${variantClasses[variant][color]}
+  ${sizeClasses[size]}
+  ${fullWidth ? 'w-full' : ''}
+  ${disabled || loading ? 'opacity-50 cursor-not-allowed' : 'cursor-pointer'}
+  ${animation}
+  ${className}
+`.trim();
+---
+
+{
+  href ? (
+    <a
+      href={href}
+      target={target}
+      {...(target === '_blank' && { rel: 'noopener noreferrer' })}
+      class={buttonClasses}
+    >
+      {iconLeft && (
+        <svg
+          class={`${iconSizes[size]} ${iconRight || !Astro.slots.default ? '' : 'mr-2'}`}
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d={iconLeft} />
+        </svg>
+      )}
+
+      {loading && (
+        <svg
+          class={`animate-spin ${iconSizes[size]} ${iconRight || !Astro.slots.default ? '' : 'mr-2'}`}
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <circle
+            class="opacity-25"
+            cx="12"
+            cy="12"
+            r="10"
+            stroke="currentColor"
+            stroke-width="4"
+          />
+          <path
+            class="opacity-75"
+            fill="currentColor"
+            d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+          />
+        </svg>
+      )}
+
+      <slot />
+
+      {iconRight && (
+        <svg
+          class={`${iconSizes[size]} ${iconLeft || !Astro.slots.default ? '' : 'ml-2'}`}
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d={iconRight} />
+        </svg>
+      )}
+    </a>
+  ) : (
+    <button type="button" disabled={disabled || loading} class={buttonClasses}>
+      {iconLeft && (
+        <svg
+          class={`${iconSizes[size]} ${iconRight || !Astro.slots.default ? '' : 'mr-2'}`}
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d={iconLeft} />
+        </svg>
+      )}
+
+      {loading && (
+        <svg
+          class={`animate-spin ${iconSizes[size]} ${iconRight || !Astro.slots.default ? '' : 'mr-2'}`}
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <circle
+            class="opacity-25"
+            cx="12"
+            cy="12"
+            r="10"
+            stroke="currentColor"
+            stroke-width="4"
+          />
+          <path
+            class="opacity-75"
+            fill="currentColor"
+            d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+          />
+        </svg>
+      )}
+
+      <slot />
+
+      {iconRight && (
+        <svg
+          class={`${iconSizes[size]} ${iconLeft || !Astro.slots.default ? '' : 'ml-2'}`}
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d={iconRight} />
+        </svg>
+      )}
+    </button>
+  )
+}

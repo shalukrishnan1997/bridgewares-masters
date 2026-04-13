@@ -1,0 +1,36 @@
+---
+interface Props {
+  variant?: 'primary' | 'secondary' | 'success' | 'warning' | 'info';
+  size?: 'sm' | 'md' | 'lg';
+  className?: string;
+}
+
+const { variant = 'primary', size = 'md', className = '' } = Astro.props;
+
+// Define variant classes based on design system
+const variantClasses = {
+  primary: 'text-teal-900 bg-teal-50 border border-teal-100',
+  secondary: 'text-stone-700 bg-stone-100 border border-stone-200',
+  success: 'text-teal-800 bg-teal-50 border border-teal-100',
+  warning: 'text-amber-800 bg-amber-50 border border-amber-100',
+  info: 'text-stone-700 bg-stone-100 border border-stone-200',
+};
+
+// Define size classes
+const sizeClasses = {
+  sm: 'px-3 py-1 text-xs',
+  md: 'px-4 py-2 text-sm',
+  lg: 'px-6 py-3 text-base',
+};
+
+const badgeClasses = `
+  inline-flex items-center font-semibold uppercase tracking-wider text-xs rounded-full
+  ${variantClasses[variant]}
+  ${sizeClasses[size]}
+  ${className}
+`.trim();
+---
+
+<div class={badgeClasses}>
+  <slot />
+</div>

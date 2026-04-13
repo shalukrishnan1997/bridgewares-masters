@@ -1,0 +1,46 @@
+---
+import CatalogLayout from '../layouts/CatalogLayout.astro';
+import { getNavTree } from '../data/catalog/index';
+import { breadcrumbStructuredData } from '../lib/breadcrumb-jsonld';
+import '../styles/global.css';
+
+const navTree = getNavTree();
+const title = 'Cookie policy | Bridgewares';
+const description =
+  'How Bridgewares uses cookies and similar technologies on bridgewares.com.';
+
+const breadcrumbList = breadcrumbStructuredData(Astro.url.origin, [
+  { name: 'Home', path: '/' },
+  { name: 'Cookie policy', path: '/cookies' },
+]);
+---
+
+<CatalogLayout {title} {description} {navTree} {breadcrumbList}>
+  <main class="border-b border-stone-200 bg-white pb-20 pt-24 lg:pt-28">
+    <div class="container mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <h1 class="font-display text-4xl font-normal text-stone-900">
+        Cookie policy
+      </h1>
+      <p class="mt-2 text-sm text-stone-500">Last updated April 2026</p>
+      <div class="mt-10 space-y-6 text-stone-600 leading-relaxed">
+        <p>
+          This site may use essential cookies required for security and basic
+          functionality. We minimise tracking and do not use third-party
+          advertising cookies by default on this marketing site.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">Your choices</h2>
+        <p>
+          You can disable cookies in your browser settings. Some features may
+          not work correctly if essential cookies are blocked.
+        </p>
+        <h2 class="font-display text-xl text-stone-900">Contact</h2>
+        <p>
+          Questions: <a
+            class="font-medium text-teal-800 underline"
+            href="mailto:info@bridgewares.com">info@bridgewares.com</a
+          >.
+        </p>
+      </div>
+    </div>
+  </main>
+</CatalogLayout>

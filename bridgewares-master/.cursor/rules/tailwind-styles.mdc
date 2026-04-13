@@ -1,0 +1,14 @@
+---
+description: Tailwind v4, global CSS, and Bridgewares design tokens
+globs: "**/*.css"
+alwaysApply: false
+---
+
+# CSS and Tailwind v4
+
+- Entry pattern: `@import "tailwindcss";` (see `src/styles/global.css`). Do **not** use legacy v3 `@tailwind base/components/utilities` in new work.
+- Vite integration belongs in **`astro.config.mjs`** via `tailwindcss()` from `@tailwindcss/vite`, not a separate PostCSS tailwind pipeline unless the project explicitly adds one.
+- Theme extension: use **`@theme`** and CSS variables already defined under `:root` for brand consistency (teal/stone B2B palette).
+- Prefer **utility classes** in `.astro` and `.tsx`; add component-scoped CSS only when utilities are awkward (complex keyframes, third-party overrides).
+- This project also imports `tw-animate-css` and `shadcn/tailwind.css` — keep new global rules compatible with those layers.
+- For unfamiliar Tailwind v4 syntax or migration questions, use **Context7** (`/websites/tailwindcss` or install guide docs) instead of v3-only sources.

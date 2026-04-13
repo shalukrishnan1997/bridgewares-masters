@@ -1,0 +1,102 @@
+---
+interface Testimonial {
+  quote: string;
+  author: string;
+  role: string;
+  company?: string;
+}
+
+interface Props {
+  testimonials: Testimonial[];
+  showQuoteIcon?: boolean;
+  className?: string;
+  /** Optional catalogue image shown beside the quote on large screens */
+  highlightImage?: string;
+  highlightImageAlt?: string;
+}
+
+const {
+  testimonials = [],
+  showQuoteIcon = true,
+  className = '',
+  highlightImage,
+  highlightImageAlt = '',
+} = Astro.props;
+---
+
+{
+  testimonials.length > 0 && (
+    <section
+      class:list={['border-y border-stone-200 bg-white py-24', className]}
+      aria-label="Client testimonial"
+    >
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-xs font-semibold uppercase tracking-[0.2em] text-teal-800 lg:text-left">
+          Client perspective
+        </p>
+        <div
+          class:list={[
+            'mx-auto mt-10 gap-10 lg:mx-0',
+            highlightImage
+              ? 'max-w-5xl lg:grid lg:grid-cols-2 lg:items-center'
+              : 'max-w-3xl',
+          ]}
+        >
+          {highlightImage && (
+            <div class="relative mb-10 overflow-hidden rounded-2xl border border-stone-200 bg-stone-100 shadow-sm lg:mb-0 lg:order-2">
+              <img
+                src={highlightImage}
+                alt={highlightImageAlt}
+                width="960"
+                height="600"
+                class="aspect-square w-full object-contain"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          )}
+          <div
+            class:list={[
+              'rounded-2xl border border-stone-200 bg-stone-50/50 px-8 py-12 md:px-12',
+              highlightImage && 'lg:order-1',
+            ]}
+          >
+            {testimonials.map((testimonial, index) => (
+              <figure data-index={index}>
+                {showQuoteIcon && (
+                  <svg
+                    class="mx-auto mb-8 h-10 w-10 text-teal-900/25"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M11.192 15.757c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.645-2.94.905-1.64 2.818-2.943 4.62-3.069v-2c-4.842.304-9.125 4.946-9.125 10.64 0 3.842 2.708 5.943 5.76 5.943 3.294 0 5.657-2.808 5.657-5.517zm9.608 0c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.645-2.94.905-1.64 2.818-2.943 4.62-3.069v-2c-4.842.304-9.125 4.946-9.125 10.64 0 3.842 2.708 5.943 5.76 5.943 3.294 0 5.657-2.808 5.657-5.517z" />
+                  </svg>
+                )}
+                <blockquote>
+                  <p class="text-center text-lg leading-relaxed text-stone-700 md:text-xl">
+                    “{testimonial.quote}”
+                  </p>
+                </blockquote>
+                <figcaption class="mt-8 text-center">
+                  <cite class="not-italic">
+                    <span class="font-semibold text-stone-900">
+                      {testimonial.author}
+                    </span>
+                    <span class="mt-1 block text-sm text-stone-600">
+                      {testimonial.role}
+                      {testimonial.company && ` · ${testimonial.company}`}
+                    </span>
+                  </cite>
+                </figcaption>
+                {index < testimonials.length - 1 && (
+                  <hr class="my-10 border-stone-200" />
+                )}
+              </figure>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

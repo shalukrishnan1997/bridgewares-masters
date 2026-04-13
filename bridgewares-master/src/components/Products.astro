@@ -1,0 +1,162 @@
+---
+interface ProductTag {
+  name: string;
+  colorClass: string;
+}
+
+interface Product {
+  title: string;
+  description: string;
+  icon: string;
+  gradientClass: string;
+  hoverColor: string;
+  tags: ProductTag[];
+  certificationIcon: string;
+  certificationText: string;
+  delay?: string;
+}
+
+interface Props {
+  title?: string;
+  subtitle?: string;
+  badge?: string;
+  badgeIcon?: string;
+  products: Product[];
+  ctaText?: string;
+  ctaIcon?: string;
+}
+
+const {
+  title = 'Premium Global Products',
+  subtitle = 'Quality goods from trusted sources worldwide, connecting markets across continents with uncompromising standards.',
+  badge = 'Our Products',
+  badgeIcon = 'M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z',
+  products = [],
+  ctaText = 'Explore Our Complete Product Range',
+  ctaIcon = 'M13 7l5 5m0 0l-5 5m5-5H6',
+} = Astro.props;
+---
+
+<!-- Enhanced Key Products Showcase -->
+<section class="py-24 bg-gradient-to-br from-gray-50 to-white" id="products">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-20">
+      <div
+        class="inline-flex items-center px-6 py-3 mb-8 text-sm font-medium text-blue-600 bg-blue-100 rounded-full shadow-soft"
+      >
+        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+          <path d={badgeIcon}></path>
+        </svg>
+        {badge}
+      </div>
+      <h2
+        class="text-responsive-4xl md:text-responsive-5xl font-bold text-gray-900 mb-8"
+      >
+        {title}
+      </h2>
+      <p
+        class="text-responsive-xl text-gray-600 max-w-4xl mx-auto leading-relaxed"
+      >
+        {subtitle}
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      {
+        products.map((product, index) => (
+          <div
+            class={`card-elevated group p-10 hover:shadow-colored animate-fade-in-up ${product.delay || ''}`}
+          >
+            <div class="relative">
+              <div
+                class={`w-20 h-20 ${product.gradientClass} rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 group-hover:animate-float transition-all duration-500`}
+              >
+                <svg
+                  class="w-10 h-10 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d={product.icon}
+                  />
+                </svg>
+              </div>
+              <div
+                class={`absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-r ${
+                  index === 0
+                    ? 'from-yellow-400 to-orange-500'
+                    : index === 1
+                      ? 'from-green-400 to-blue-500 delay-100'
+                      : 'from-purple-400 to-pink-500 delay-200'
+                } rounded-full animate-pulse`}
+              />
+            </div>
+
+            <h3
+              class={`text-2xl font-bold text-gray-900 mb-4 ${product.hoverColor} transition-colors duration-300`}
+            >
+              {product.title}
+            </h3>
+            <p class="text-gray-600 mb-8 leading-relaxed">
+              {product.description}
+            </p>
+
+            <div class="flex flex-wrap gap-3 mb-6">
+              {product.tags.map((tag) => (
+                <span
+                  class={`px-4 py-2 ${tag.colorClass} text-sm rounded-full font-medium`}
+                >
+                  {tag.name}
+                </span>
+              ))}
+            </div>
+
+            <div class="pt-4 border-t border-gray-100">
+              <div class="flex items-center text-sm text-gray-500">
+                <svg
+                  class="w-4 h-4 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d={product.certificationIcon}
+                  />
+                </svg>
+                {product.certificationText}
+              </div>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+
+    <!-- Enhanced CTA Button -->
+    <div class="text-center mt-16 animate-fade-in-up delay-600">
+      <button
+        class="btn-primary text-lg px-10 py-4 inline-flex items-center group"
+      >
+        <span>{ctaText}</span>
+        <svg
+          class="w-5 h-5 ml-3 group-hover:translate-x-1 transition-transform duration-300"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d={ctaIcon}></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>

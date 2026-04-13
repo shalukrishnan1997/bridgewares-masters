@@ -1,0 +1,207 @@
+---
+import { getImage } from 'astro:assets';
+import { resolveCatalogImage } from '../lib/assets-images';
+import { publicAssetUrl, usesRemotePublicAssets } from '../lib/public-asset-url';
+
+export interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  canonical?: string;
+  noindex?: boolean;
+  keywords?: string[];
+  author?: string;
+  ogType?: string;
+  twitterCard?: 'summary' | 'summary_large_image' | 'app' | 'player';
+  structuredData?: Record<string, unknown> | Record<string, unknown>[];
+  /** Appended to default @graph (e.g. BreadcrumbList) */
+  breadcrumbList?: Record<string, unknown>;
+}
+
+const {
+  title = 'Bridgewares - Your Trusted Partner in Global Trade & Commodities',
+  description = 'Bridgewares connects businesses across continents, specializing in the import and export of premium food products, agro-commodities, and essential goods. Expert global trading solutions worldwide.',
+  image = '/images/products/rice/basmati-rice/1121-basmati-rice.webp',
+  canonical = Astro.url.href,
+  noindex = false,
+  keywords = [
+    'global trade',
+    'international commerce',
+    'food products',
+    'agro-commodities',
+    'export',
+    'import',
+    'trading',
+  ],
+  author = 'Bridgewares',
+  ogType = 'website',
+  twitterCard = 'summary_large_image',
+  structuredData,
+  breadcrumbList,
+} = Astro.props;
+
+const siteUrl = Astro.site?.href ?? 'https://bridgewares.com/';
+const base = siteUrl.replace(/\/$/, '');
+
+function legacyAbsoluteSocialImage(img: string): string {
+  if (img.startsWith('http://') || img.startsWith('https://')) return img;
+  const path = img.startsWith('/') ? img : `/${img}`;
+  return Astro.site ? new URL(path, Astro.site).href : path;
+}
+
+let socialImageUrl = legacyAbsoluteSocialImage(image);
+if (!image.startsWith('http://') && !image.startsWith('https://')) {
+  if (usesRemotePublicAssets()) {
+    socialImageUrl = publicAssetUrl(image);
+  } else {
+    const catalogMeta = resolveCatalogImage(image);
+    if (catalogMeta) {
+      const opt = await getImage({
+        src: catalogMeta,
+        width: 1200,
+        format: 'webp',
+      });
+      socialImageUrl = new URL(opt.src, siteUrl).href;
+    }
+  }
+}
+const logoUrl = `${base}/favicon.svg`;
+
+const defaultStructuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${base}/#website`,
+      url: `${base}/`,
+      name: 'Bridgewares',
+      description:
+        'B2B export of Indian agro commodities and food-grade ingredients for importers and brands worldwide.',
+      publisher: { '@id': `${base}/#organization` },
+      inLanguage: 'en',
+      potentialAction: {
+        '@type': 'CommunicateAction',
+        name: 'Request a quote',
+        target: {
+          '@type': 'EntryPoint',
+          urlTemplate: `${base}/request-quote`,
+        },
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${base}/#organization`,
+      name: 'Bridgewares',
+      url: `${base}/`,
+      logo: logoUrl,
+      email: 'info@bridgewares.com',
+      description:
+        'Merchant export and international trading company focused on food-grade agro commodities, with coordination across the United Kingdom and India.',
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          contactType: 'sales',
+          email: 'info@bridgewares.com',
+          telephone: '+44-7404-979307',
+          areaServed: 'GB',
+          availableLanguage: ['English'],
+        },
+        {
+          '@type': 'ContactPoint',
+          contactType: 'sales',
+          email: 'info@bridgewares.com',
+          telephone: '+91-97908-29711',
+          areaServed: 'IN',
+          availableLanguage: ['English'],
+        },
+      ],
+      address: [
+        {
+          '@type': 'PostalAddress',
+          streetAddress: '121 Bath Road, Slough',
+          addressLocality: 'Berkshire',
+          postalCode: 'SL1 3UW',
+          addressCountry: 'GB',
+        },
+        {
+          '@type': 'PostalAddress',
+          streetAddress: '1/694, Valaiyapathi Salai, Mogappair East',
+          addressLocality: 'Chennai',
+          postalCode: '600 037',
+          addressCountry: 'IN',
+        },
+      ],
+    },
+  ],
+};
+
+function isProductSchema(
+  data: Record<string, unknown> | Record<string, unknown>[] | undefined
+): data is Record<string, unknown> {
+  return (
+    typeof data === 'object' &&
+    data !== null &&
+    !Array.isArray(data) &&
+    data['@type'] === 'Product'
+  );
+}
+
+const baseGraph = defaultStructuredData['@graph'] as object[];
+const crumb = breadcrumbList ? [breadcrumbList as object] : [];
+
+const finalStructuredData = isProductSchema(structuredData)
+  ? {
+      '@context': 'https://schema.org',
+      '@graph': [...baseGraph, ...crumb, structuredData as object],
+    }
+  : structuredData
+    ? {
+        '@context': 'https://schema.org',
+        '@graph': [...baseGraph, ...crumb, structuredData as object],
+      }
+    : crumb.length
+      ? {
+          '@context': 'https://schema.org',
+          '@graph': [...baseGraph, ...crumb],
+        }
+      : defaultStructuredData;
+---
+
+<!-- SEO Meta Tags -->
+<title>{title}</title>
+<meta name="description" content={description} />
+{keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
+<meta name="author" content={author} />
+
+<!-- Canonical URL -->
+<link rel="canonical" href={canonical} />
+
+<!-- Robots meta tag -->
+{noindex && <meta name="robots" content="noindex, nofollow" />}
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content={ogType} />
+<meta property="og:url" content={canonical} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={socialImageUrl} />
+<meta property="og:site_name" content="Bridgewares" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content={twitterCard} />
+<meta name="twitter:url" content={canonical} />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={socialImageUrl} />
+
+<!-- Additional Meta Tags for Better SEO -->
+<meta name="language" content="English" />
+<meta name="revisit-after" content="7 days" />
+<meta name="distribution" content="global" />
+
+<!-- Structured Data -->
+<script
+  is:inline
+  type="application/ld+json"
+  set:html={JSON.stringify(finalStructuredData)}
+/>

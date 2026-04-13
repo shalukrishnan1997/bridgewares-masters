@@ -1,0 +1,195 @@
+{
+  "generatedAt": "2026-04-09T19:49:39.460Z",
+  "source": "bridgewares",
+  "totals": {
+    "categories": 11,
+    "subcategories": 32,
+    "products": 134,
+    "urlsCrawled": 178
+  },
+  "byCategory": [
+    {
+      "slug": "animal-feed",
+      "subcategories": [
+        {
+          "slug": "corn-maize",
+          "productCount": 2
+        },
+        {
+          "slug": "millets",
+          "productCount": 2
+        },
+        {
+          "slug": "other",
+          "productCount": 3
+        }
+      ]
+    },
+    {
+      "slug": "cereals-flour",
+      "subcategories": [
+        {
+          "slug": "cereals",
+          "productCount": 5
+        },
+        {
+          "slug": "flour",
+          "productCount": 5
+        }
+      ]
+    },
+    {
+      "slug": "coffee",
+      "subcategories": [
+        {
+          "slug": "coffee-beans",
+          "productCount": 4
+        },
+        {
+          "slug": "instant-coffee",
+          "productCount": 3
+        }
+      ]
+    },
+    {
+      "slug": "herbs",
+      "subcategories": [
+        {
+          "slug": "fruits-pods",
+          "productCount": 4
+        },
+        {
+          "slug": "leaves-flowers",
+          "productCount": 4
+        },
+        {
+          "slug": "other",
+          "productCount": 2
+        },
+        {
+          "slug": "roots-rhizomes",
+          "productCount": 5
+        },
+        {
+          "slug": "seeds",
+          "productCount": 9
+        }
+      ]
+    },
+    {
+      "slug": "dehydrated-products",
+      "subcategories": [
+        {
+          "slug": "powder",
+          "productCount": 3
+        },
+        {
+          "slug": "whole",
+          "productCount": 2
+        }
+      ]
+    },
+    {
+      "slug": "dry-fruits",
+      "subcategories": [
+        {
+          "slug": "cashews",
+          "productCount": 2
+        },
+        {
+          "slug": "nutmeg",
+          "productCount": 1
+        },
+        {
+          "slug": "raisins",
+          "productCount": 5
+        },
+        {
+          "slug": "walnuts",
+          "productCount": 2
+        }
+      ]
+    },
+    {
+      "slug": "food-chemicals",
+      "subcategories": [
+        {
+          "slug": "food-additives",
+          "productCount": 3
+        },
+        {
+          "slug": "food-colors",
+          "productCount": 8
+        },
+        {
+          "slug": "plant-ingredients",
+          "productCount": 1
+        },
+        {
+          "slug": "sugars-carbohydrates",
+          "productCount": 6
+        }
+      ]
+    },
+    {
+      "slug": "rice",
+      "subcategories": [
+        {
+          "slug": "basmati-rice",
+          "productCount": 4
+        },
+        {
+          "slug": "non-basmati-rice",
+          "productCount": 7
+        }
+      ]
+    },
+    {
+      "slug": "spices",
+      "subcategories": [
+        {
+          "slug": "mixed-spices",
+          "productCount": 2
+        },
+        {
+          "slug": "powdered-spices",
+          "productCount": 5
+        },
+        {
+          "slug": "whole-spices",
+          "productCount": 17
+        }
+      ]
+    },
+    {
+      "slug": "oil-seeds",
+      "subcategories": [
+        {
+          "slug": "groundnuts",
+          "productCount": 4
+        },
+        {
+          "slug": "other-oil-seeds",
+          "productCount": 6
+        },
+        {
+          "slug": "sesame-seeds",
+          "productCount": 4
+        }
+      ]
+    },
+    {
+      "slug": "pulses",
+      "subcategories": [
+        {
+          "slug": "split-pulses",
+          "productCount": 3
+        },
+        {
+          "slug": "whole-pulses",
+          "productCount": 1
+        }
+      ]
+    }
+  ]
+}

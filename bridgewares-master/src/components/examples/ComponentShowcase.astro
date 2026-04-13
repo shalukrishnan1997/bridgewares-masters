@@ -1,0 +1,158 @@
+---
+// Example of how to use the new reusable components
+import SectionHeader from '../ui/SectionHeader.astro';
+import Card from '../ui/Card.astro';
+import IconBox from '../ui/IconBox.astro';
+import Badge from '../ui/Badge.astro';
+import Button from '../ui/Button.astro';
+import Grid from '../ui/Grid.astro';
+---
+
+<!-- Example Usage Section -->
+<section class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header Example -->
+    <SectionHeader
+      badge="UI Components"
+      title="Reusable Component Examples"
+      subtitle="Showcasing the flexible and reusable components we've created"
+      alignment="center"
+      badgeVariant="primary"
+    />
+
+    <!-- Cards Grid Example -->
+    <Grid cols="1" responsive={{ sm: '2', lg: '3' }} gap="lg" className="mt-16">
+      <!-- Card Example 1 -->
+      <Card variant="elevated" hover={true} padding="lg" radius="xl">
+        <IconBox
+          size="lg"
+          variant="gradient"
+          color="blue"
+          shape="rounded"
+          iconPath="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+          className="mb-6"
+        />
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Featured Service</h3>
+        <p class="text-gray-600 mb-4">
+          This is an example of using our reusable Card and IconBox components
+          together.
+        </p>
+        <Badge variant="primary" size="sm">Premium</Badge>
+      </Card>
+
+      <!-- Card Example 2 -->
+      <Card
+        variant="gradient"
+        gradient="bg-gradient-to-br from-purple-50 to-pink-50"
+        padding="lg"
+      >
+        <IconBox
+          size="md"
+          variant="solid"
+          color="purple"
+          shape="circle"
+          iconPath="M13 10V3L4 14h7v7l9-11h-7z"
+          className="mb-6"
+        />
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Lightning Fast</h3>
+        <p class="text-gray-600 mb-4">
+          Another example showcasing different variants and styles.
+        </p>
+        <div class="flex gap-2">
+          <Badge variant="secondary" size="sm">Fast</Badge>
+          <Badge variant="success" size="sm">Reliable</Badge>
+        </div>
+      </Card>
+
+      <!-- Card Example 3 -->
+      <Card variant="bordered" hover={true} padding="lg">
+        <IconBox
+          size="lg"
+          variant="ghost"
+          color="green"
+          iconPath="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+          className="mb-6"
+        />
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Quality Assured</h3>
+        <p class="text-gray-600 mb-4">
+          Examples of different component variants working together seamlessly.
+        </p>
+        <Badge variant="success" size="sm">Certified</Badge>
+      </Card>
+    </Grid>
+
+    <!-- Button Examples -->
+    <div class="mt-16 text-center space-y-4">
+      <h3 class="text-2xl font-bold text-gray-900 mb-8">Button Variations</h3>
+      <div class="flex flex-wrap justify-center gap-4">
+        <Button
+          variant="primary"
+          size="lg"
+          iconRight="M13 7l5 5m0 0l-5 5m5-5H6"
+        >
+          Primary Button
+        </Button>
+        <Button
+          variant="secondary"
+          size="lg"
+          iconLeft="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"
+        >
+          Secondary Button
+        </Button>
+        <Button variant="outline" size="lg" color="purple">
+          Outline Button
+        </Button>
+        <Button variant="ghost" size="lg" color="green"> Ghost Button </Button>
+      </div>
+    </div>
+
+    <!-- Icon Box Examples -->
+    <div class="mt-16">
+      <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">
+        Icon Box Variations
+      </h3>
+      <div class="flex flex-wrap justify-center gap-6">
+        <IconBox
+          size="2xl"
+          variant="solid"
+          color="blue"
+          shape="circle"
+          iconPath="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+        />
+        <IconBox
+          size="2xl"
+          variant="outline"
+          color="green"
+          shape="rounded"
+          iconPath="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+        />
+        <IconBox
+          size="2xl"
+          variant="ghost"
+          color="purple"
+          shape="square"
+          iconPath="M13 10V3L4 14h7v7l9-11h-7z"
+        />
+        <IconBox
+          size="2xl"
+          variant="gradient"
+          color="pink"
+          shape="circle"
+          iconPath="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+        />
+      </div>
+    </div>
+
+    <!-- Badge Examples -->
+    <div class="mt-16 text-center">
+      <h3 class="text-2xl font-bold text-gray-900 mb-8">Badge Variations</h3>
+      <div class="flex flex-wrap justify-center gap-4">
+        <Badge variant="primary" size="lg">Primary</Badge>
+        <Badge variant="secondary" size="lg">Secondary</Badge>
+        <Badge variant="success" size="lg">Success</Badge>
+        <Badge variant="warning" size="lg">Warning</Badge>
+        <Badge variant="info" size="lg">Info</Badge>
+      </div>
+    </div>
+  </div>
+</section>

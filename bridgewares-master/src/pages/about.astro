@@ -1,0 +1,127 @@
+---
+import CatalogLayout from '../layouts/CatalogLayout.astro';
+import ManagementTeamGrid from '../components/react/ManagementTeamGrid';
+import { getNavTree } from '../data/catalog/index';
+import { managementTeam } from '../data/site/management-team';
+import { getCatalogImageUrl } from '../lib/catalog-image-url';
+import { usesRemotePublicAssets } from '../lib/public-asset-url';
+import { breadcrumbStructuredData } from '../lib/breadcrumb-jsonld';
+import '../styles/global.css';
+
+const navTree = getNavTree();
+const title = 'About Bridgewares | B2B agro export';
+const description =
+  'Merchant export and trading company focused on food-grade Indian agro commodities, with UK and India coordination for importers and brands.';
+
+const breadcrumbList = breadcrumbStructuredData(Astro.url.origin, [
+  { name: 'Home', path: '/' },
+  { name: 'About', path: '/about' },
+]);
+
+/** Responsive widths for leadership portraits (originals are multi-hundred px to ~1k wide). */
+const TEAM_IMG_W = { sm: 480, full: 960 } as const;
+
+const teamGridMembers = await Promise.all(
+  managementTeam.map(async (m) => {
+    const urlSm = await getCatalogImageUrl(m.image, TEAM_IMG_W.sm);
+    const urlFull = await getCatalogImageUrl(m.image, TEAM_IMG_W.full);
+    const imageSrc = urlFull ?? m.image;
+    const imageSrcSet =
+      !usesRemotePublicAssets() && urlSm && urlFull && urlSm !== urlFull
+        ? `${urlSm} ${TEAM_IMG_W.sm}w, ${urlFull} ${TEAM_IMG_W.full}w`
+        : undefined;
+    return {
+      name: m.name,
+      role: m.role,
+      bio: m.bio,
+      imageSrc,
+      imageSrcSet,
+      contact: m.contact,
+    };
+  })
+);
+---
+
+<CatalogLayout {title} {description} {navTree} {breadcrumbList}>
+  <main class="border-b border-stone-200 bg-white pb-20 pt-24 lg:pt-28">
+    <div class="container mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-800">
+        About us
+      </p>
+      <h1
+        class="mt-3 font-display text-4xl font-normal text-stone-900 md:text-5xl"
+      >
+        Who we are
+      </h1>
+      <div class="mt-10 space-y-6 text-lg leading-relaxed text-stone-600">
+        <p>
+          Bridgewares is a merchant export and international trading company
+          focused on food-grade agro commodities and related ingredients. Since
+          2012 we have grown from regional trading into a multi-market business
+          with coordination across the <strong
+            class="font-semibold text-stone-800">United Kingdom</strong
+          > and <strong class="font-semibold text-stone-800">India</strong>.
+        </p>
+        <p>
+          We work with farmers, processors, and manufacturers to place Indian
+          rice, spices, pulses, oil seeds, coffee, cereals, dry fruits,
+          dehydrated lines, herbs, food chemicals, and animal feed into
+          wholesale, industrial, and private-label channels worldwide — with
+          clear specifications, documentation, and execution discipline.
+        </p>
+        <p>
+          We work <strong class="font-semibold text-stone-800"
+            >exclusively with B2B buyers</strong
+          >: importers, distributors, manufacturers, and private-label owners.
+          We do not sell retail quantities through this site.
+        </p>
+      </div>
+      <div class="mt-12 flex flex-wrap gap-4">
+        <a
+          href="/products"
+          class="inline-flex rounded-full bg-teal-900 px-6 py-3 text-sm font-semibold text-white hover:bg-teal-800"
+        >
+          Browse catalogue
+        </a>
+        <a
+          href="/request-quote"
+          class="inline-flex rounded-full border-2 border-teal-900 px-6 py-3 text-sm font-semibold text-teal-900 hover:bg-teal-50"
+        >
+          Request a quote
+        </a>
+        <a
+          href="/export-logistics"
+          class="inline-flex rounded-full border border-stone-300 px-6 py-3 text-sm font-semibold text-stone-700 hover:border-stone-400"
+        >
+          Export & logistics
+        </a>
+      </div>
+    </div>
+
+    <section
+      aria-labelledby="management-heading"
+      class="mt-16 border-t border-stone-200 bg-stone-50"
+    >
+      <div
+        class="container mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
+      >
+        <p
+          class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-800"
+        >
+          Leadership
+        </p>
+        <h2
+          id="management-heading"
+          class="mt-3 font-display text-3xl font-normal text-stone-900 md:text-4xl"
+        >
+          Management team
+        </h2>
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+          Experienced directors overseeing strategy, operations, partnerships,
+          and market development for Bridgewares&rsquo; B2B export programmes.
+        </p>
+        <ManagementTeamGrid client:visible members={teamGridMembers} />
+      </div>
+    </section>
+  </main>
+</CatalogLayout>

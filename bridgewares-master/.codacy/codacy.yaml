@@ -1,0 +1,4 @@
+runtimes:
+  - java@17.0.10
+tools:
+  - pmd@7.11.0

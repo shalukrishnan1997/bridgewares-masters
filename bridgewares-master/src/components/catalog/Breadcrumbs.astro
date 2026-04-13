@@ -1,0 +1,32 @@
+---
+import type { BreadcrumbItem } from '../../types/catalog';
+
+interface Props {
+  items: BreadcrumbItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav aria-label="Breadcrumb" class="text-sm text-stone-600 mb-8">
+  <ol class="flex flex-wrap items-center gap-2">
+    {
+      items.map((item, i) => (
+        <li class="flex items-center gap-2">
+          {i > 0 && (
+            <span class="text-stone-400" aria-hidden="true">
+              /
+            </span>
+          )}
+          {i === items.length - 1 ? (
+            <span class="font-medium text-stone-900">{item.label}</span>
+          ) : (
+            <a href={item.href} class="hover:text-teal-800 transition-colors">
+              {item.label}
+            </a>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</nav>

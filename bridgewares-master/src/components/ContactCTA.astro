@@ -1,0 +1,223 @@
+---
+import ContactCtaDots from './react/ContactCtaDots.tsx';
+
+interface ContactInfo {
+  icon: string;
+  label: string;
+  bgColor: string;
+  iconColor: string;
+  type: string;
+  value?: string;
+  phone?: string;
+  address?: string;
+}
+
+interface EngagementOption {
+  title: string;
+  description: string;
+  /** Defaults to mailto enquiry when omitted */
+  href?: string;
+}
+
+interface Props {
+  description?: string;
+  badge?: string;
+  primaryButton?: string;
+  secondaryButton?: string;
+  contactInfo: ContactInfo[];
+  engagementOptions?: EngagementOption[];
+  altOptionsTitle?: string;
+  /** Optional full-bleed background URL (pass a build-optimized URL from `getCatalogImageUrl`) */
+  backdropImage?: string;
+  primaryHref?: string;
+  secondaryHref?: string;
+}
+
+const {
+  description = 'Share your product list, specifications, destination, and volumes. Our UK and India desks respond with next steps and documentation expectations.',
+  badge = 'Contact',
+  primaryButton = 'Email for a quote',
+  secondaryButton = 'Browse catalogue',
+  contactInfo = [],
+  engagementOptions = [],
+  altOptionsTitle = 'Other ways to engage',
+  backdropImage,
+  primaryHref: primaryHrefProp,
+  secondaryHref: secondaryHrefProp,
+} = Astro.props;
+
+const mailHref =
+  'mailto:info@bridgewares.com?subject=Bridgewares%20B2B%20enquiry';
+const primaryHref = primaryHrefProp ?? mailHref;
+const secondaryHref = secondaryHrefProp ?? '/products';
+---
+
+<section
+  class="relative overflow-hidden border-t border-teal-950/50 bg-gradient-to-b from-teal-950 via-teal-950 to-stone-950 py-24 text-white"
+  id="contact"
+>
+  {
+    backdropImage && (
+      <div
+        class="pointer-events-none absolute inset-0 bg-cover bg-center opacity-[0.11]"
+        style={`background-image: url('${backdropImage}')`}
+        aria-hidden="true"
+      />
+    )
+  }
+  <div
+    class="pointer-events-none absolute inset-0 opacity-[0.07]"
+    style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.9) 1px, transparent 0); background-size: 24px 24px;"
+    aria-hidden="true"
+  >
+  </div>
+  <div
+    class="pointer-events-none absolute -right-32 top-0 h-96 w-96 rounded-full bg-teal-600/20 blur-3xl"
+    aria-hidden="true"
+  >
+  </div>
+  <div
+    class="pointer-events-none absolute -left-24 bottom-0 h-80 w-80 rounded-full bg-stone-600/15 blur-3xl"
+    aria-hidden="true"
+  >
+  </div>
+
+  <ContactCtaDots client:visible />
+
+  <div class="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
+    <div
+      class="mx-auto max-w-3xl text-center lg:mx-0 lg:max-w-2xl lg:text-left"
+    >
+      <p
+        class="inline-flex rounded-full border border-teal-700/60 bg-teal-900/40 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-teal-100"
+      >
+        {badge}
+      </p>
+      <h2
+        class="mt-6 font-display text-4xl font-normal tracking-tight text-white md:text-5xl"
+      >
+        Work with Bridgewares
+      </h2>
+      <p class="mt-5 text-lg leading-relaxed text-stone-300">
+        {description}
+      </p>
+      <div
+        class="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center lg:justify-start"
+      >
+        <a
+          href={primaryHref}
+          class="inline-flex items-center justify-center rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-teal-950 shadow-md transition hover:bg-teal-50"
+        >
+          {primaryButton}
+        </a>
+        <a
+          href={secondaryHref}
+          class="inline-flex items-center justify-center rounded-full border-2 border-white/35 px-8 py-3.5 text-sm font-semibold text-white transition hover:border-white/60 hover:bg-white/10"
+        >
+          {secondaryButton}
+        </a>
+      </div>
+    </div>
+
+    {
+      contactInfo.length > 0 && (
+        <div class="mt-20 border-t border-white/10 pt-16">
+          <div class="grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-3 md:gap-8">
+            {contactInfo.map((contact) => (
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm transition hover:border-teal-600/40 hover:bg-white/[0.07]">
+                <div class="flex flex-col items-center text-center md:block md:text-left">
+                  <div
+                    class:list={[
+                      'mb-4 flex h-12 w-12 items-center justify-center rounded-xl md:mx-0',
+                      contact.bgColor,
+                    ]}
+                  >
+                    <svg
+                      class:list={['h-6 w-6', contact.iconColor]}
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path d={contact.icon} />
+                    </svg>
+                  </div>
+                  <h3 class="text-base font-semibold text-white">
+                    {contact.label}
+                  </h3>
+                  <div class="mt-3 text-left text-sm text-stone-300">
+                    {contact.type === 'email' && contact.value && (
+                      <a
+                        href={`mailto:${contact.value}`}
+                        class="font-medium text-teal-100 underline-offset-4 hover:text-white hover:underline"
+                      >
+                        {contact.value}
+                      </a>
+                    )}
+                    {contact.type === 'location' && (
+                      <div class="space-y-4">
+                        {contact.address && (
+                          <div>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400">
+                              Address
+                            </p>
+                            <p class="mt-1 leading-relaxed">
+                              {contact.address}
+                            </p>
+                          </div>
+                        )}
+                        {contact.phone && (
+                          <div>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400">
+                              Phone
+                            </p>
+                            <div class="mt-1 space-y-1">
+                              {contact.phone.split(', ').map((phone) => (
+                                <div>
+                                  <a
+                                    href={`tel:${phone.replace(/\s/g, '')}`}
+                                    class="block text-teal-100 hover:text-white hover:underline"
+                                  >
+                                    {phone}
+                                  </a>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )
+    }
+
+    {
+      engagementOptions.length > 0 && (
+        <div class="mt-16 border-t border-white/10 pt-16">
+          <h3 class="text-center font-display text-xl font-normal text-white md:text-left">
+            {altOptionsTitle}
+          </h3>
+          <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {engagementOptions.map((option) => (
+              <a
+                href={option.href ?? mailHref}
+                class="rounded-xl border border-white/10 bg-white/5 px-5 py-4 text-left transition hover:border-teal-600/50 hover:bg-white/[0.08]"
+              >
+                <span class="block text-sm font-semibold text-white">
+                  {option.title}
+                </span>
+                <span class="mt-1 block text-sm text-stone-400">
+                  {option.description}
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )
+    }
+  </div>
+</section>

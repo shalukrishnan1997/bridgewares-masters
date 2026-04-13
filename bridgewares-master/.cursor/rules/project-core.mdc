@@ -1,0 +1,28 @@
+---
+description: Bridgewares stack, tooling, aliases, and when to use Context7 docs
+alwaysApply: true
+---
+
+# Bridgewares — project context
+
+## Stack
+
+- **Framework**: Astro 6 (content-first, static by default)
+- **Interactivity**: React 19 via `@astrojs/react` (islands only; hydrate with `client:*` from Astro pages)
+- **Styling**: Tailwind CSS 4 with `@tailwindcss/vite` in `astro.config.mjs` (not PostCSS)
+- **UI primitives**: shadcn-style components (`src/components/ui/`), Radix, `class-variance-authority`, `tailwind-merge`, `clsx`
+- **Motion / UX**: `motion`, `lenis` where already used
+- **Deploy**: `@astrojs/cloudflare` + `wrangler.toml` → **Cloudflare Workers** (`pnpm run deploy` uses `dist/server/wrangler.json`; CI in `.github/workflows/deploy-cloudflare-workers.yml`)
+- **TypeScript**: `astro/tsconfigs/strict`; import from `@/` → `src/`
+
+## Commands
+
+Use **pnpm**: `pnpm run dev`, `build`, `deploy`, `preview`, `lint`, `lint:fix`, `format`.
+
+## Documentation (Context7)
+
+For **library-specific** or version-sensitive APIs (Astro, React, Tailwind v4, Cloudflare Workers, Wrangler), use the **Context7** MCP: resolve the library ID, then `query-docs`. Prefer that over guessing migration details (especially Tailwind v3 vs v4). Do not use Context7 for one-off business logic or repo-only conventions.
+
+## Scope of changes
+
+Match existing patterns in `src/`; avoid drive-by refactors and unrelated files. Keep `site` in `astro.config.mjs` aligned with production domain.

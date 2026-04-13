@@ -1,0 +1,14 @@
+---
+description: React 19 components as Astro islands and shared UI patterns
+globs: "**/*.tsx"
+alwaysApply: false
+---
+
+# React in this repo
+
+- Components here are almost always **hydrated islands** from `.astro`. Design APIs assuming they may run only on the client after hydration unless used in a server context Astro documents allow.
+- Prefer **function components** and hooks. Follow existing file layout: `src/components/react/` for page-level islands, `src/components/ui/` for reusable primitives.
+- Merge Tailwind classes with `cn()` from `@/lib/utils` (not ad-hoc string concatenation).
+- Keep island bundles small: lift static markup to `.astro`; pass minimal serializable props from Astro into React.
+- For Radix/shadcn-style pieces, preserve accessibility patterns (labels, focus, keyboard) already present in sibling components.
+- When behavior or types are unclear, query **Context7** for React 19 or Radix patterns rather than outdated examples.

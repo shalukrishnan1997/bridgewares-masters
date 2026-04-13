@@ -1,0 +1,79 @@
+---
+import SectionHeader from './ui/SectionHeader.astro';
+
+interface ServiceItem {
+  title: string;
+  description: string;
+  icon: string;
+  features: string[];
+}
+
+interface Props {
+  title?: string;
+  subtitle?: string;
+  badge?: string;
+  services: ServiceItem[];
+}
+
+const {
+  title = 'How we support B2B buyers',
+  subtitle = 'Export coordination, specification discipline, and documentation aligned to your market — from enquiry through shipment.',
+  badge = 'Services',
+  services = [],
+} = Astro.props;
+---
+
+<section class="border-y border-stone-200 bg-white py-24" id="services">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-14">
+      <SectionHeader
+        badge={badge}
+        title={title}
+        subtitle={subtitle}
+        badgeVariant="primary"
+      />
+    </div>
+
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
+      {
+        services.map((service) => (
+          <article class="rounded-2xl border border-stone-200 bg-stone-50/40 p-8 lg:p-10 transition hover:border-teal-800/20 hover:bg-white hover:shadow-md">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-teal-900 text-white">
+              <svg
+                class="h-7 w-7"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d={service.icon} />
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-2xl font-normal text-stone-900">
+              {service.title}
+            </h3>
+            <p class="mt-3 text-stone-600 leading-relaxed">
+              {service.description}
+            </p>
+            <ul class="mt-6 space-y-3">
+              {service.features.map((feature) => (
+                <li class="flex items-start gap-3 text-stone-700">
+                  <svg
+                    class="mt-0.5 h-5 w-5 shrink-0 text-teal-800"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span class="text-sm leading-relaxed sm:text-base">
+                    {feature}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

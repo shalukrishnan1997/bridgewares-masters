@@ -1,0 +1,82 @@
+---
+interface Props {
+  variant?: 'default' | 'elevated' | 'gradient' | 'bordered' | 'glass';
+  padding?: 'sm' | 'md' | 'lg' | 'xl';
+  radius?: 'none' | 'sm' | 'md' | 'lg' | 'xl' | '2xl' | '3xl';
+  shadow?: 'none' | 'sm' | 'md' | 'lg' | 'xl' | 'colored';
+  hover?: boolean;
+  animation?: string;
+  className?: string;
+  gradient?: string;
+  as?: 'div' | 'article' | 'section';
+}
+
+const {
+  variant = 'default',
+  padding = 'md',
+  radius = 'xl',
+  shadow = 'md',
+  hover = false,
+  animation = '',
+  className = '',
+  gradient = '',
+  as: Tag = 'div',
+} = Astro.props as Props;
+
+// Define variant classes
+const variantClasses = {
+  default: 'bg-white border border-stone-200',
+  elevated: 'bg-white border border-stone-200 shadow-md',
+  gradient: `${gradient || 'bg-gradient-to-br from-stone-50 to-teal-50/40'}`,
+  bordered: 'bg-white border-2 border-stone-200',
+  glass: 'bg-white/90 backdrop-blur-md border border-stone-200/80',
+};
+
+// Define padding classes
+const paddingClasses = {
+  sm: 'p-4',
+  md: 'p-6',
+  lg: 'p-8',
+  xl: 'p-10',
+};
+
+// Define radius classes
+const radiusClasses = {
+  none: 'rounded-none',
+  sm: 'rounded-sm',
+  md: 'rounded-md',
+  lg: 'rounded-lg',
+  xl: 'rounded-xl',
+  '2xl': 'rounded-2xl',
+  '3xl': 'rounded-3xl',
+};
+
+// Define shadow classes
+const shadowClasses = {
+  none: '',
+  sm: 'shadow-sm',
+  md: 'shadow-md',
+  lg: 'shadow-lg',
+  xl: 'shadow-xl',
+  colored: 'shadow-lg hover:shadow-colored',
+};
+
+// Define hover classes
+const hoverClasses = hover
+  ? 'transition-all duration-300 hover:scale-105 hover:shadow-lg'
+  : '';
+
+const cardClasses = `
+  ${variantClasses[variant]}
+  ${paddingClasses[padding]}
+  ${radiusClasses[radius]}
+  ${shadowClasses[shadow]}
+  ${hoverClasses}
+  ${animation}
+  ${className}
+`.trim();
+---
+
+<Tag class={cardClasses}>
+  <slot />
+</Tag>

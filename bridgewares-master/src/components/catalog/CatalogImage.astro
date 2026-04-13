@@ -1,0 +1,76 @@
+---
+import { Image } from 'astro:assets';
+import { resolveCatalogImage } from '@/lib/assets-images';
+import { publicAssetUrl, usesRemotePublicAssets } from '@/lib/public-asset-url';
+
+interface Props {
+  catalogPath: string;
+  alt: string;
+  class?: string;
+  widths?: number[];
+  sizes?: string;
+  loading?: 'eager' | 'lazy';
+  width?: number;
+  height?: number;
+  fetchpriority?: 'high' | 'low' | 'auto';
+}
+
+const {
+  catalogPath,
+  alt,
+  class: className = '',
+  widths = [640, 960],
+  sizes = '(max-width: 1024px) 100vw, 640px',
+  loading = 'lazy',
+  width = 960,
+  height = 960,
+  fetchpriority,
+} = Astro.props;
+
+const remote = usesRemotePublicAssets();
+const remoteUrl = remote ? publicAssetUrl(catalogPath) : '';
+const localMeta = !remote ? resolveCatalogImage(catalogPath) : undefined;
+---
+
+{
+  remote && remoteUrl && (
+    <img
+      src={remoteUrl}
+      alt={alt}
+      width={width}
+      height={height}
+      class={className}
+      loading={loading}
+      decoding="async"
+      fetchpriority={fetchpriority}
+    />
+  )
+}
+{
+  !remote && localMeta && (
+    <Image
+      src={localMeta}
+      alt={alt}
+      widths={widths}
+      sizes={sizes}
+      class={className}
+      loading={loading}
+      decoding="async"
+      fetchpriority={fetchpriority}
+    />
+  )
+}
+{
+  !remote && !localMeta && (
+    <img
+      src={catalogPath}
+      alt={alt}
+      width={width}
+      height={height}
+      class={className}
+      loading={loading}
+      decoding="async"
+      fetchpriority={fetchpriority}
+    />
+  )
+}

@@ -1,0 +1,166 @@
+---
+import CatalogImage from '@/components/catalog/CatalogImage.astro';
+import CatalogLayout from '../layouts/CatalogLayout.astro';
+import { getNavTree } from '../data/catalog/index';
+import { breadcrumbStructuredData } from '../lib/breadcrumb-jsonld';
+import '../styles/global.css';
+
+const navTree = getNavTree();
+const title = 'Certifications & compliance | Bridgewares';
+const description =
+  'Food safety, export registration, and market access documentation aligned to Indian agro export programmes — discussed per product and destination.';
+
+/** Compliance programme graphics under `src/assets/images/site/compliance/` (same CDN paths as catalogue). */
+const certs = [
+  {
+    name: 'ISO 22000:2018',
+    blurb:
+      'Food safety management — demonstrates a structured approach to hazards along the chain for food-grade commodities.',
+    image: '/images/site/compliance/iso-22000-2018.webp',
+    imageAlt: 'ISO 22000:2018 — programme reference graphic; current Bridgewares scope on request.',
+  },
+  {
+    name: 'FSSAI (India)',
+    blurb:
+      'Food business compliance in India for products under Indian food safety regulations.',
+    image: '/images/site/compliance/fssai.webp',
+    imageAlt: 'FSSAI — programme reference graphic for Indian food business compliance.',
+  },
+  {
+    name: 'Halal India',
+    blurb:
+      'Religious dietary compliance for Middle Eastern and other halal-market requirements, where applicable to the product line.',
+    image: '/images/site/compliance/halal-india.webp',
+    imageAlt: 'Halal India — programme reference graphic; applies where relevant to the SKU.',
+  },
+  {
+    name: 'Kosher',
+    blurb:
+      'Jewish dietary law compliance for relevant markets and SKUs, where certified.',
+    image: '/images/site/compliance/kosher.webp',
+    imageAlt: 'Kosher — programme reference graphic; applies where relevant to the SKU.',
+  },
+  {
+    name: 'APEDA / RCMC',
+    blurb:
+      'Export registration context for agricultural and processed food products from India.',
+    image: '/images/site/compliance/rcmc-apeda.webp',
+    imageAlt: 'APEDA RCMC — export registration reference graphic.',
+  },
+  {
+    name: 'Spices Board RCMC',
+    blurb:
+      'Registration-cum-membership for spice exports where the product falls under board jurisdiction.',
+    image: '/images/site/compliance/rcmc-spices-board.webp',
+    imageAlt: 'Spices Board RCMC — registration reference graphic.',
+  },
+  {
+    name: 'Coffee Board RCMC',
+    blurb:
+      'Coffee export registration context for green and processed coffee lines.',
+    image: '/images/site/compliance/rcmc-coffee-board.webp',
+    imageAlt: 'Coffee Board RCMC — registration reference graphic.',
+  },
+  {
+    name: 'IOPEPC RCMC',
+    blurb:
+      'Oilseeds and allied product export promotion council registration where relevant.',
+    image: '/images/site/compliance/rcmc-iopepc.webp',
+    imageAlt: 'IOPEPC RCMC — registration reference graphic.',
+  },
+  {
+    name: 'Inspection Certificate (SGS / BV)',
+    blurb:
+      'Pre-shipment inspection certification ensuring quality, weight verification, and compliance with agreed specifications before shipment.',
+    image: 'https://via.placeholder.com/300x200?text=Inspection+Certificate',
+    imageAlt:
+      'Inspection Certificate placeholder graphic for SGS or Bureau Veritas pre-shipment checks.',
+  },
+  {
+    name: 'Radiation-Free Certificate',
+    blurb:
+      'Certification confirming that the scrap material is free from radioactive substances and safe for import as per regulatory requirements.',
+    image: 'https://via.placeholder.com/300x200?text=Radiation-Free+Certificate',
+    imageAlt: 'Radiation-Free Certificate placeholder graphic.',
+  },
+];
+
+const ogImage = certs[0]!.image;
+
+const breadcrumbList = breadcrumbStructuredData(Astro.url.origin, [
+  { name: 'Home', path: '/' },
+  { name: 'Certifications', path: '/certifications' },
+]);
+---
+
+<CatalogLayout {title} {description} image={ogImage} {navTree} {breadcrumbList}>
+  <main class="border-b border-stone-200 bg-stone-50 pb-20 pt-24 lg:pt-28">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-3xl text-center">
+        <p
+          class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-800"
+        >
+          Trust
+        </p>
+        <h1
+          class="mt-3 font-display text-4xl font-normal text-stone-900 md:text-5xl"
+        >
+          Certifications & compliance
+        </h1>
+        <p class="mt-6 text-lg leading-relaxed text-stone-600">
+          Buyers need to know how quality and export eligibility are governed.
+          The list below describes <strong class="text-stone-800"
+            >typical documentation families</strong
+          > for Indian agro export. Your formal dossier is confirmed per enquiry,
+          product, and destination.
+        </p>
+      </div>
+
+      <div
+        class="mx-auto mt-6 max-w-3xl rounded-2xl border border-amber-200/80 bg-amber-50/80 px-5 py-4 text-sm text-amber-950"
+      >
+        Certificate scans and registrations are programme-specific. Request
+        current <strong>Bridgewares-issued</strong> copies when you
+        <a
+          href="/request-quote"
+          class="font-semibold underline underline-offset-2">request a quote</a
+        >.
+      </div>
+
+      <ul
+        class="mx-auto mt-14 grid max-w-6xl list-none gap-8 sm:grid-cols-2 lg:grid-cols-3"
+      >
+        {
+          certs.map((c) => (
+            <li class="overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm">
+              <div class="relative aspect-[4/3] bg-white">
+                <CatalogImage
+                  catalogPath={c.image}
+                  alt={c.imageAlt}
+                  class="h-full w-full object-contain p-4"
+                  width={720}
+                  height={540}
+                  widths={[480, 720]}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  loading="lazy"
+                />
+              </div>
+              <div class="border-t border-stone-100 p-5">
+                <h2 class="font-display text-lg text-stone-900">{c.name}</h2>
+                <p class="mt-2 text-sm leading-relaxed text-stone-600">
+                  {c.blurb}
+                </p>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+
+      <p class="mx-auto mt-14 max-w-2xl text-center text-sm text-stone-500">
+        Third-party inspection (e.g. SGS) and additional market-specific
+        certificates can be discussed when you share destination and product
+        specifications.
+      </p>
+    </div>
+  </main>
+</CatalogLayout>

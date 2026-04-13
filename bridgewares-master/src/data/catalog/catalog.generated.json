@@ -1,0 +1,1631 @@
+{
+  "categories": [
+    {
+      "slug": "animal-feed",
+      "title": "Animal Feed",
+      "shortDescription": "Animal Feed — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Animal Feed under agreed specifications for Animal Feed. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "corn-maize",
+          "title": "Corn & Maize",
+          "shortDescription": "Corn & Maize — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Corn & Maize under agreed specifications for Animal Feed. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "corn-grits",
+              "title": "Corn Grits",
+              "shortDescription": "Corn Grits — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Corn Grits under agreed specifications for Animal Feed (Corn & Maize). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Corn Grits | Bridgewares",
+              "seoDescription": "Corn Grits — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/animal-feed/corn-maize/corn-grits.webp"
+            },
+            {
+              "slug": "yellow-corn",
+              "title": "Yellow Corn",
+              "shortDescription": "Yellow Corn — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Yellow Corn under agreed specifications for Animal Feed (Corn & Maize). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Yellow Corn | Bridgewares",
+              "seoDescription": "Yellow Corn — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/animal-feed/corn-maize/yellow-corn.webp"
+            }
+          ]
+        },
+        {
+          "slug": "millets",
+          "title": "Millets",
+          "shortDescription": "Millets — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Millets under agreed specifications for Animal Feed. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "green-millet",
+              "title": "Green Millet",
+              "shortDescription": "Green Millet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Green Millet under agreed specifications for Animal Feed (Millets). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Green Millet | Bridgewares",
+              "seoDescription": "Green Millet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/animal-feed/millets/green-millet.webp"
+            },
+            {
+              "slug": "yellow-millet",
+              "title": "Yellow Millet",
+              "shortDescription": "Yellow Millet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Yellow Millet under agreed specifications for Animal Feed (Millets). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Yellow Millet | Bridgewares",
+              "seoDescription": "Yellow Millet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/animal-feed/millets/yellow-millet.webp"
+            }
+          ]
+        },
+        {
+          "slug": "other",
+          "title": "Other",
+          "shortDescription": "Other — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Other under agreed specifications for Animal Feed. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "safflower",
+              "title": "Safflower",
+              "shortDescription": "Safflower — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Safflower under agreed specifications for Animal Feed (Other). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Safflower | Bridgewares",
+              "seoDescription": "Safflower — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/animal-feed/other/safflower.webp"
+            },
+            {
+              "slug": "sorghum-feed",
+              "title": "Sorghum",
+              "shortDescription": "Sorghum — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sorghum under agreed specifications for Animal Feed (Other). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sorghum | Bridgewares",
+              "seoDescription": "Sorghum — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/animal-feed/other/sorghum-feed.webp"
+            },
+            {
+              "slug": "soya",
+              "title": "Soya",
+              "shortDescription": "Soya — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Soya under agreed specifications for Animal Feed (Other). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Soya | Bridgewares",
+              "seoDescription": "Soya — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/animal-feed/other/soya.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cereals-flour",
+      "title": "Cereals & Flour",
+      "shortDescription": "Cereals & Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Cereals & Flour under agreed specifications for Cereals & Flour. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "cereals",
+          "title": "Cereals",
+          "shortDescription": "Cereals — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Cereals under agreed specifications for Cereals & Flour. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "corn",
+              "title": "Corn",
+              "shortDescription": "Corn — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Corn under agreed specifications for Cereals & Flour (Cereals). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Corn | Bridgewares",
+              "seoDescription": "Corn — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/cereals/corn.webp"
+            },
+            {
+              "slug": "green-millet",
+              "title": "Green Millet",
+              "shortDescription": "Green Millet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Green Millet under agreed specifications for Cereals & Flour (Cereals). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Green Millet | Bridgewares",
+              "seoDescription": "Green Millet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/cereals/green-millet.webp"
+            },
+            {
+              "slug": "quinoa",
+              "title": "Quinoa",
+              "shortDescription": "Quinoa — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Quinoa under agreed specifications for Cereals & Flour (Cereals). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Quinoa | Bridgewares",
+              "seoDescription": "Quinoa — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/cereals/quinoa.webp"
+            },
+            {
+              "slug": "sorghum",
+              "title": "Sorghum",
+              "shortDescription": "Sorghum — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sorghum under agreed specifications for Cereals & Flour (Cereals). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sorghum | Bridgewares",
+              "seoDescription": "Sorghum — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/cereals/sorghum.webp"
+            },
+            {
+              "slug": "wheat",
+              "title": "Wheat",
+              "shortDescription": "Wheat — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Wheat under agreed specifications for Cereals & Flour (Cereals). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Wheat | Bridgewares",
+              "seoDescription": "Wheat — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/cereals/wheat.webp"
+            }
+          ]
+        },
+        {
+          "slug": "flour",
+          "title": "Flour",
+          "shortDescription": "Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Flour under agreed specifications for Cereals & Flour. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "corn-flour",
+              "title": "Corn Flour",
+              "shortDescription": "Corn Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Corn Flour under agreed specifications for Cereals & Flour (Flour). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Corn Flour | Bridgewares",
+              "seoDescription": "Corn Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/flour/corn-flour.webp"
+            },
+            {
+              "slug": "millet-flour",
+              "title": "Millet Flour",
+              "shortDescription": "Millet Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Millet Flour under agreed specifications for Cereals & Flour (Flour). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Millet Flour | Bridgewares",
+              "seoDescription": "Millet Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/flour/millet-flour.webp"
+            },
+            {
+              "slug": "semolina",
+              "title": "Semolina",
+              "shortDescription": "Semolina — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Semolina under agreed specifications for Cereals & Flour (Flour). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Semolina | Bridgewares",
+              "seoDescription": "Semolina — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/flour/semolina.webp"
+            },
+            {
+              "slug": "sorghum-flour",
+              "title": "Sorghum Flour",
+              "shortDescription": "Sorghum Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sorghum Flour under agreed specifications for Cereals & Flour (Flour). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sorghum Flour | Bridgewares",
+              "seoDescription": "Sorghum Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/flour/sorghum-flour.webp"
+            },
+            {
+              "slug": "wheat-flour",
+              "title": "Wheat Flour",
+              "shortDescription": "Wheat Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Wheat Flour under agreed specifications for Cereals & Flour (Flour). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Wheat Flour | Bridgewares",
+              "seoDescription": "Wheat Flour — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/cereals-flour/flour/wheat-flour.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "coffee",
+      "title": "Coffee",
+      "shortDescription": "Coffee — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Coffee under agreed specifications for Coffee. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "coffee-beans",
+          "title": "Coffee Beans",
+          "shortDescription": "Coffee Beans — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Coffee Beans under agreed specifications for Coffee. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "arabica-cherry",
+              "title": "Arabica Cherry",
+              "shortDescription": "Arabica Cherry — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Arabica Cherry under agreed specifications for Coffee (Coffee Beans). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Arabica Cherry | Bridgewares",
+              "seoDescription": "Arabica Cherry — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/coffee/coffee-beans/arabica-cherry.webp"
+            },
+            {
+              "slug": "arabica-plantation",
+              "title": "Arabica Plantation",
+              "shortDescription": "Arabica Plantation — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Arabica Plantation under agreed specifications for Coffee (Coffee Beans). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Arabica Plantation | Bridgewares",
+              "seoDescription": "Arabica Plantation — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programm",
+              "image": "/images/products/coffee/coffee-beans/arabica-plantation.webp"
+            },
+            {
+              "slug": "robusta-cherry",
+              "title": "Robusta Cherry",
+              "shortDescription": "Robusta Cherry — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Robusta Cherry under agreed specifications for Coffee (Coffee Beans). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Robusta Cherry | Bridgewares",
+              "seoDescription": "Robusta Cherry — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/coffee/coffee-beans/robusta-cherry.webp"
+            },
+            {
+              "slug": "robusta-parchment",
+              "title": "Robusta Parchment",
+              "shortDescription": "Robusta Parchment — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Robusta Parchment under agreed specifications for Coffee (Coffee Beans). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Robusta Parchment | Bridgewares",
+              "seoDescription": "Robusta Parchment — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/coffee/coffee-beans/robusta-parchment.webp"
+            }
+          ]
+        },
+        {
+          "slug": "instant-coffee",
+          "title": "Instant Coffee",
+          "shortDescription": "Instant Coffee — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Instant Coffee under agreed specifications for Coffee. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "agglomerated",
+              "title": "Agglomerated",
+              "shortDescription": "Agglomerated — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Agglomerated under agreed specifications for Coffee (Instant Coffee). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Agglomerated | Bridgewares",
+              "seoDescription": "Agglomerated — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/coffee/instant-coffee/agglomerated.webp"
+            },
+            {
+              "slug": "freeze-dried",
+              "title": "Freeze Dried",
+              "shortDescription": "Freeze Dried — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Freeze Dried under agreed specifications for Coffee (Instant Coffee). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Freeze Dried | Bridgewares",
+              "seoDescription": "Freeze Dried — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/coffee/instant-coffee/freeze-dried.webp"
+            },
+            {
+              "slug": "spray-dried",
+              "title": "Spray-Dried",
+              "shortDescription": "Spray-Dried — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Spray-Dried under agreed specifications for Coffee (Instant Coffee). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Spray-Dried | Bridgewares",
+              "seoDescription": "Spray-Dried — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/coffee/instant-coffee/spray-dried.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "herbs",
+      "title": "Crude Drugs",
+      "shortDescription": "Crude Drugs — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Crude Drugs under agreed specifications for Crude Drugs. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "fruits-pods",
+          "title": "Fruits & Pods",
+          "shortDescription": "Fruits & Pods — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Fruits & Pods under agreed specifications for Crude Drugs. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "croton-tiglium",
+              "title": "Croton Tiglium",
+              "shortDescription": "Croton Tiglium — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Croton Tiglium under agreed specifications for Crude Drugs (Fruits & Pods). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Croton Tiglium | Bridgewares",
+              "seoDescription": "Croton Tiglium — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/fruits-pods/croton-tiglium.webp"
+            },
+            {
+              "slug": "long-pepper",
+              "title": "Long Pepper",
+              "shortDescription": "Long Pepper — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Long Pepper under agreed specifications for Crude Drugs (Fruits & Pods). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Long Pepper | Bridgewares",
+              "seoDescription": "Long Pepper — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/fruits-pods/long-pepper.webp"
+            },
+            {
+              "slug": "senna-pods",
+              "title": "Senna Pods",
+              "shortDescription": "Senna Pods — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Senna Pods under agreed specifications for Crude Drugs (Fruits & Pods). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Senna Pods | Bridgewares",
+              "seoDescription": "Senna Pods — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/fruits-pods/senna-pods.webp"
+            },
+            {
+              "slug": "terminalia-chebula",
+              "title": "Terminalia Chebula",
+              "shortDescription": "Terminalia Chebula — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Terminalia Chebula under agreed specifications for Crude Drugs (Fruits & Pods). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Terminalia Chebula | Bridgewares",
+              "seoDescription": "Terminalia Chebula — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programm",
+              "image": "/images/products/herbs/fruits-pods/terminalia-chebula.webp"
+            }
+          ]
+        },
+        {
+          "slug": "leaves-flowers",
+          "title": "Leaves & Flowers",
+          "shortDescription": "Leaves & Flowers — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Leaves & Flowers under agreed specifications for Crude Drugs. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "dagar-phool",
+              "title": "Dagar Phool",
+              "shortDescription": "Dagar Phool — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Dagar Phool under agreed specifications for Crude Drugs (Leaves & Flowers). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Dagar Phool | Bridgewares",
+              "seoDescription": "Dagar Phool — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/leaves-flowers/dagar-phool.webp"
+            },
+            {
+              "slug": "mace",
+              "title": "Mace",
+              "shortDescription": "Mace — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Mace under agreed specifications for Crude Drugs (Leaves & Flowers). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Mace | Bridgewares",
+              "seoDescription": "Mace — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/leaves-flowers/mace.webp"
+            },
+            {
+              "slug": "rose-flower",
+              "title": "Rose Flower",
+              "shortDescription": "Rose Flower — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Rose Flower under agreed specifications for Crude Drugs (Leaves & Flowers). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Rose Flower | Bridgewares",
+              "seoDescription": "Rose Flower — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/leaves-flowers/rose-flower.webp"
+            },
+            {
+              "slug": "senna-leaves",
+              "title": "Senna Leaves",
+              "shortDescription": "Senna Leaves — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Senna Leaves under agreed specifications for Crude Drugs (Leaves & Flowers). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Senna Leaves | Bridgewares",
+              "seoDescription": "Senna Leaves — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/leaves-flowers/senna-leaves.webp"
+            }
+          ]
+        },
+        {
+          "slug": "other",
+          "title": "Other",
+          "shortDescription": "Other — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Other under agreed specifications for Crude Drugs. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "catechu",
+              "title": "Catechu",
+              "shortDescription": "Catechu — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Catechu under agreed specifications for Crude Drugs (Other). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Catechu | Bridgewares",
+              "seoDescription": "Catechu — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/other/catechu.webp"
+            },
+            {
+              "slug": "himej",
+              "title": "Himej",
+              "shortDescription": "Himej — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Himej under agreed specifications for Crude Drugs (Other). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Himej | Bridgewares",
+              "seoDescription": "Himej — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/other/himej.webp"
+            }
+          ]
+        },
+        {
+          "slug": "roots-rhizomes",
+          "title": "Roots",
+          "shortDescription": "Roots — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Roots under agreed specifications for Crude Drugs. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "ashwagandha",
+              "title": "Ashwagandha",
+              "shortDescription": "Ashwagandha — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Ashwagandha under agreed specifications for Crude Drugs (Roots). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Ashwagandha | Bridgewares",
+              "seoDescription": "Ashwagandha — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/roots-rhizomes/ashwagandha.webp"
+            },
+            {
+              "slug": "galangal-root",
+              "title": "Galangal Root",
+              "shortDescription": "Galangal Root — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Galangal Root under agreed specifications for Crude Drugs (Roots). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Galangal Root | Bridgewares",
+              "seoDescription": "Galangal Root — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/roots-rhizomes/galangal-root.webp"
+            },
+            {
+              "slug": "karchoor",
+              "title": "Karchoor",
+              "shortDescription": "Karchoor — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Karchoor under agreed specifications for Crude Drugs (Roots). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Karchoor | Bridgewares",
+              "seoDescription": "Karchoor — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/roots-rhizomes/karchoor.webp"
+            },
+            {
+              "slug": "majith",
+              "title": "Majith",
+              "shortDescription": "Majith — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Majith under agreed specifications for Crude Drugs (Roots). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Majith | Bridgewares",
+              "seoDescription": "Majith — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/roots-rhizomes/majith.webp"
+            },
+            {
+              "slug": "zedoary-roots",
+              "title": "Zedoary Roots",
+              "shortDescription": "Zedoary Roots — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Zedoary Roots under agreed specifications for Crude Drugs (Roots). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Zedoary Roots | Bridgewares",
+              "seoDescription": "Zedoary Roots — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/roots-rhizomes/zedoary-roots.webp"
+            }
+          ]
+        },
+        {
+          "slug": "seeds",
+          "title": "Seeds",
+          "shortDescription": "Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Seeds under agreed specifications for Crude Drugs. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "babchi-seeds",
+              "title": "Babchi Seeds",
+              "shortDescription": "Babchi Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Babchi Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Babchi Seeds | Bridgewares",
+              "seoDescription": "Babchi Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/seeds/babchi-seeds.webp"
+            },
+            {
+              "slug": "basil-seeds",
+              "title": "Basil Seeds",
+              "shortDescription": "Basil Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Basil Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Basil Seeds | Bridgewares",
+              "seoDescription": "Basil Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/seeds/basil-seeds.webp"
+            },
+            {
+              "slug": "cassia-toria-seeds",
+              "title": "Cassia Toria Seeds",
+              "shortDescription": "Cassia Toria Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Cassia Toria Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Cassia Toria Seeds | Bridgewares",
+              "seoDescription": "Cassia Toria Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programm",
+              "image": "/images/products/herbs/seeds/cassia-toria-seeds.webp"
+            },
+            {
+              "slug": "chia-seeds",
+              "title": "Chia Seeds",
+              "shortDescription": "Chia Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Chia Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Chia Seeds | Bridgewares",
+              "seoDescription": "Chia Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/seeds/chia-seeds.webp"
+            },
+            {
+              "slug": "flax-seeds",
+              "title": "Flax Seeds",
+              "shortDescription": "Flax Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Flax Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Flax Seeds | Bridgewares",
+              "seoDescription": "Flax Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/seeds/flax-seeds.webp"
+            },
+            {
+              "slug": "harmal-seeds",
+              "title": "Harmal Seeds",
+              "shortDescription": "Harmal Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Harmal Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Harmal Seeds | Bridgewares",
+              "seoDescription": "Harmal Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/seeds/harmal-seeds.webp"
+            },
+            {
+              "slug": "helim-seeds",
+              "title": "Helim Seeds (Asalio)",
+              "shortDescription": "Helim Seeds (Asalio) — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Helim Seeds (Asalio) under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Helim Seeds (Asalio) | Bridgewares",
+              "seoDescription": "Helim Seeds (Asalio) — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label progra",
+              "image": "/images/products/herbs/seeds/helim-seeds.webp"
+            },
+            {
+              "slug": "jequirity-seeds",
+              "title": "Jequirity Seeds",
+              "shortDescription": "Jequirity Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Jequirity Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Jequirity Seeds | Bridgewares",
+              "seoDescription": "Jequirity Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/seeds/jequirity-seeds.webp"
+            },
+            {
+              "slug": "parsley-seeds",
+              "title": "Parsley Seeds",
+              "shortDescription": "Parsley Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Parsley Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Parsley Seeds | Bridgewares",
+              "seoDescription": "Parsley Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/herbs/seeds/parsley-seeds.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dehydrated-products",
+      "title": "Dehydrated Products",
+      "shortDescription": "Dehydrated Products — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Dehydrated Products under agreed specifications for Dehydrated Products. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "powder",
+          "title": "Powder",
+          "shortDescription": "Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Powder under agreed specifications for Dehydrated Products. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "garlic-powder",
+              "title": "Garlic Powder",
+              "shortDescription": "Garlic Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Garlic Powder under agreed specifications for Dehydrated Products (Powder). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Garlic Powder | Bridgewares",
+              "seoDescription": "Garlic Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dehydrated-products/powder/garlic-powder.webp"
+            },
+            {
+              "slug": "onion-powder",
+              "title": "Onion Powder",
+              "shortDescription": "Onion Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Onion Powder under agreed specifications for Dehydrated Products (Powder). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Onion Powder | Bridgewares",
+              "seoDescription": "Onion Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dehydrated-products/powder/onion-powder.webp"
+            },
+            {
+              "slug": "tomato-powder",
+              "title": "Tomato Powder",
+              "shortDescription": "Tomato Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Tomato Powder under agreed specifications for Dehydrated Products (Powder). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Tomato Powder | Bridgewares",
+              "seoDescription": "Tomato Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dehydrated-products/powder/tomato-powder.webp"
+            }
+          ]
+        },
+        {
+          "slug": "whole",
+          "title": "Pieces",
+          "shortDescription": "Pieces — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Pieces under agreed specifications for Dehydrated Products. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "garlic",
+              "title": "Dehydrated Garlic",
+              "shortDescription": "Dehydrated Garlic — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Dehydrated Garlic under agreed specifications for Dehydrated Products (Pieces). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Dehydrated Garlic | Bridgewares",
+              "seoDescription": "Dehydrated Garlic — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/dehydrated-products/whole/garlic.webp"
+            },
+            {
+              "slug": "onion",
+              "title": "Dehydrated Onion",
+              "shortDescription": "Dehydrated Onion — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Dehydrated Onion under agreed specifications for Dehydrated Products (Pieces). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Dehydrated Onion | Bridgewares",
+              "seoDescription": "Dehydrated Onion — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes",
+              "image": "/images/products/dehydrated-products/whole/onion.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dry-fruits",
+      "title": "Dry Fruits",
+      "shortDescription": "Dry Fruits — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Dry Fruits under agreed specifications for Dry Fruits. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "cashews",
+          "title": "Cashews",
+          "shortDescription": "Cashews — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Cashews under agreed specifications for Dry Fruits. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "scorched-whole-cashews",
+              "title": "Scorched Whole Cashews",
+              "shortDescription": "Scorched Whole Cashews — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Scorched Whole Cashews under agreed specifications for Dry Fruits (Cashews). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Scorched Whole Cashews | Bridgewares",
+              "seoDescription": "Scorched Whole Cashews — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label prog",
+              "image": "/images/products/dry-fruits/cashews/scorched-whole-cashews.webp"
+            },
+            {
+              "slug": "white-whole-cashews",
+              "title": "White Whole Cashews",
+              "shortDescription": "White Whole Cashews — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports White Whole Cashews under agreed specifications for Dry Fruits (Cashews). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "White Whole Cashews | Bridgewares",
+              "seoDescription": "White Whole Cashews — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label program",
+              "image": "/images/products/dry-fruits/cashews/white-whole-cashews.webp"
+            }
+          ]
+        },
+        {
+          "slug": "nutmeg",
+          "title": "Nutmeg",
+          "shortDescription": "Nutmeg — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Nutmeg under agreed specifications for Dry Fruits. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "nutmeg",
+              "title": "Nutmeg",
+              "shortDescription": "Nutmeg — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Nutmeg under agreed specifications for Dry Fruits (Nutmeg). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Nutmeg | Bridgewares",
+              "seoDescription": "Nutmeg — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/nutmeg/nutmeg.webp"
+            }
+          ]
+        },
+        {
+          "slug": "raisins",
+          "title": "Raisins",
+          "shortDescription": "Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Raisins under agreed specifications for Dry Fruits. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "black-raisins",
+              "title": "Black Raisins",
+              "shortDescription": "Black Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Black Raisins under agreed specifications for Dry Fruits (Raisins). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Black Raisins | Bridgewares",
+              "seoDescription": "Black Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/raisins/black-raisins.webp"
+            },
+            {
+              "slug": "brown-raisins",
+              "title": "Brown Raisins",
+              "shortDescription": "Brown Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Brown Raisins under agreed specifications for Dry Fruits (Raisins). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Brown Raisins | Bridgewares",
+              "seoDescription": "Brown Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/raisins/brown-raisins.webp"
+            },
+            {
+              "slug": "golden-raisins",
+              "title": "Golden Raisins",
+              "shortDescription": "Golden Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Golden Raisins under agreed specifications for Dry Fruits (Raisins). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Golden Raisins | Bridgewares",
+              "seoDescription": "Golden Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/raisins/golden-raisins.webp"
+            },
+            {
+              "slug": "green-raisins",
+              "title": "Green Raisins",
+              "shortDescription": "Green Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Green Raisins under agreed specifications for Dry Fruits (Raisins). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Green Raisins | Bridgewares",
+              "seoDescription": "Green Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/raisins/green-raisins.webp"
+            },
+            {
+              "slug": "malayar-raisins",
+              "title": "Malayar Raisins",
+              "shortDescription": "Malayar Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Malayar Raisins under agreed specifications for Dry Fruits (Raisins). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Malayar Raisins | Bridgewares",
+              "seoDescription": "Malayar Raisins — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/raisins/malayar-raisins.webp"
+            }
+          ]
+        },
+        {
+          "slug": "walnuts",
+          "title": "Walnuts",
+          "shortDescription": "Walnuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Walnuts under agreed specifications for Dry Fruits. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "amber-walnuts",
+              "title": "Amber Walnuts",
+              "shortDescription": "Amber Walnuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Amber Walnuts under agreed specifications for Dry Fruits (Walnuts). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Amber Walnuts | Bridgewares",
+              "seoDescription": "Amber Walnuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/walnuts/amber-walnuts.webp"
+            },
+            {
+              "slug": "light-walnuts",
+              "title": "Light Walnuts",
+              "shortDescription": "Light Walnuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Light Walnuts under agreed specifications for Dry Fruits (Walnuts). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Light Walnuts | Bridgewares",
+              "seoDescription": "Light Walnuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/dry-fruits/walnuts/light-walnuts.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "food-chemicals",
+      "title": "Food Chemicals",
+      "shortDescription": "Food Chemicals — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Food Chemicals under agreed specifications for Food Chemicals. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "food-additives",
+          "title": "Food Additives",
+          "shortDescription": "Food Additives — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Food Additives under agreed specifications for Food Chemicals. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "guar-gum",
+              "title": "Guar Gum",
+              "shortDescription": "Guar Gum — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Guar Gum under agreed specifications for Food Chemicals (Food Additives). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Guar Gum | Bridgewares",
+              "seoDescription": "Guar Gum — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-additives/guar-gum.webp"
+            },
+            {
+              "slug": "psyllium",
+              "title": "Psyllium",
+              "shortDescription": "Psyllium — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Psyllium under agreed specifications for Food Chemicals (Food Additives). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Psyllium | Bridgewares",
+              "seoDescription": "Psyllium — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-additives/psyllium.webp"
+            },
+            {
+              "slug": "sodium-bicarbonate",
+              "title": "Sodium Bicarbonate",
+              "shortDescription": "Sodium Bicarbonate — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sodium Bicarbonate under agreed specifications for Food Chemicals (Food Additives). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sodium Bicarbonate | Bridgewares",
+              "seoDescription": "Sodium Bicarbonate — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programm",
+              "image": "/images/products/food-chemicals/food-additives/sodium-bicarbonate.webp"
+            }
+          ]
+        },
+        {
+          "slug": "food-colors",
+          "title": "Food Colours",
+          "shortDescription": "Food Colours — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Food Colours under agreed specifications for Food Chemicals. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "acid-blue",
+              "title": "Acid Blue",
+              "shortDescription": "Acid Blue — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Acid Blue under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Acid Blue | Bridgewares",
+              "seoDescription": "Acid Blue — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/acid-blue.webp"
+            },
+            {
+              "slug": "acid-re",
+              "title": "Acid Red",
+              "shortDescription": "Acid Red — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Acid Red under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Acid Red | Bridgewares",
+              "seoDescription": "Acid Red — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/acid-re.webp"
+            },
+            {
+              "slug": "auramine",
+              "title": "Auramine",
+              "shortDescription": "Auramine — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Auramine under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Auramine | Bridgewares",
+              "seoDescription": "Auramine — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/auramine.webp"
+            },
+            {
+              "slug": "crocein",
+              "title": "Crocein",
+              "shortDescription": "Crocein — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Crocein under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Crocein | Bridgewares",
+              "seoDescription": "Crocein — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/crocein.webp"
+            },
+            {
+              "slug": "direct-black",
+              "title": "Direct Black",
+              "shortDescription": "Direct Black — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Direct Black under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Direct Black | Bridgewares",
+              "seoDescription": "Direct Black — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/direct-black.webp"
+            },
+            {
+              "slug": "fast-violet",
+              "title": "Fast Violet",
+              "shortDescription": "Fast Violet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Fast Violet under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Fast Violet | Bridgewares",
+              "seoDescription": "Fast Violet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/fast-violet.webp"
+            },
+            {
+              "slug": "methylene-blue",
+              "title": "Methylene Blue",
+              "shortDescription": "Methylene Blue — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Methylene Blue under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Methylene Blue | Bridgewares",
+              "seoDescription": "Methylene Blue — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/methylene-blue.webp"
+            },
+            {
+              "slug": "ponceua-4r",
+              "title": "Ponceua 4R",
+              "shortDescription": "Ponceua 4R — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Ponceua 4R under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Ponceua 4R | Bridgewares",
+              "seoDescription": "Ponceua 4R — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/food-colors/ponceua-4r.webp"
+            }
+          ]
+        },
+        {
+          "slug": "plant-ingredients",
+          "title": "Plant Ingredients",
+          "shortDescription": "Plant Ingredients — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Plant Ingredients under agreed specifications for Food Chemicals. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "soya-beans",
+              "title": "Soya",
+              "shortDescription": "Soya — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Soya under agreed specifications for Food Chemicals (Plant Ingredients). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Soya | Bridgewares",
+              "seoDescription": "Soya — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/plant-ingredients/soya-beans.webp"
+            }
+          ]
+        },
+        {
+          "slug": "sugars-carbohydrates",
+          "title": "Sugars & Carbohydrates",
+          "shortDescription": "Sugars & Carbohydrates — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Sugars & Carbohydrates under agreed specifications for Food Chemicals. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "dextrose",
+              "title": "Dextrose",
+              "shortDescription": "Dextrose — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Dextrose under agreed specifications for Food Chemicals (Sugars & Carbohydrates). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Dextrose | Bridgewares",
+              "seoDescription": "Dextrose — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/sugars-carbohydrates/dextrose.webp"
+            },
+            {
+              "slug": "liquid-glucose",
+              "title": "Liquid Glucose",
+              "shortDescription": "Liquid Glucose — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Liquid Glucose under agreed specifications for Food Chemicals (Sugars & Carbohydrates). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Liquid Glucose | Bridgewares",
+              "seoDescription": "Liquid Glucose — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/sugars-carbohydrates/liquid-glucose.webp"
+            },
+            {
+              "slug": "maize-starch",
+              "title": "Maize Starch",
+              "shortDescription": "Maize Starch — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Maize Starch under agreed specifications for Food Chemicals (Sugars & Carbohydrates). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Maize Starch | Bridgewares",
+              "seoDescription": "Maize Starch — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/sugars-carbohydrates/maize-starch.webp"
+            },
+            {
+              "slug": "malt-extract",
+              "title": "Malt Extract",
+              "shortDescription": "Malt Extract — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Malt Extract under agreed specifications for Food Chemicals (Sugars & Carbohydrates). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Malt Extract | Bridgewares",
+              "seoDescription": "Malt Extract — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/sugars-carbohydrates/malt-extract.webp"
+            },
+            {
+              "slug": "maltodextrin",
+              "title": "Maltodextrin",
+              "shortDescription": "Maltodextrin — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Maltodextrin under agreed specifications for Food Chemicals (Sugars & Carbohydrates). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Maltodextrin | Bridgewares",
+              "seoDescription": "Maltodextrin — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/sugars-carbohydrates/maltodextrin.webp"
+            },
+            {
+              "slug": "sorbitol",
+              "title": "Sorbitol",
+              "shortDescription": "Sorbitol — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sorbitol under agreed specifications for Food Chemicals (Sugars & Carbohydrates). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sorbitol | Bridgewares",
+              "seoDescription": "Sorbitol — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/food-chemicals/sugars-carbohydrates/sorbitol.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rice",
+      "title": "Indian Rice",
+      "shortDescription": "Indian Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Indian Rice under agreed specifications for Indian Rice. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "basmati-rice",
+          "title": "Basmati Rice",
+          "shortDescription": "Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Basmati Rice under agreed specifications for Indian Rice. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "1121-basmati-rice",
+              "title": "1121 Basmati Rice",
+              "shortDescription": "1121 Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports 1121 Basmati Rice under agreed specifications for Indian Rice (Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "1121 Basmati Rice | Bridgewares",
+              "seoDescription": "1121 Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/rice/basmati-rice/1121-basmati-rice.webp"
+            },
+            {
+              "slug": "1509-basmati-rice",
+              "title": "1509 Basmati Rice",
+              "shortDescription": "1509 Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports 1509 Basmati Rice under agreed specifications for Indian Rice (Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "1509 Basmati Rice | Bridgewares",
+              "seoDescription": "1509 Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/rice/basmati-rice/1509-basmati-rice.webp"
+            },
+            {
+              "slug": "1718-basmati-rice",
+              "title": "1718 Basmati Rice",
+              "shortDescription": "1718 Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports 1718 Basmati Rice under agreed specifications for Indian Rice (Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "1718 Basmati Rice | Bridgewares",
+              "seoDescription": "1718 Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/rice/basmati-rice/1718-basmati-rice.webp"
+            },
+            {
+              "slug": "pusa-basmati-rice",
+              "title": "Pusa Basmati Rice",
+              "shortDescription": "Pusa Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Pusa Basmati Rice under agreed specifications for Indian Rice (Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Pusa Basmati Rice | Bridgewares",
+              "seoDescription": "Pusa Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/rice/basmati-rice/pusa-basmati-rice.webp"
+            }
+          ]
+        },
+        {
+          "slug": "non-basmati-rice",
+          "title": "Non-Basmati Rice",
+          "shortDescription": "Non-Basmati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Non-Basmati Rice under agreed specifications for Indian Rice. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "ir-36-64-rice",
+              "title": "IR 36/64 Rice",
+              "shortDescription": "IR 36/64 Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports IR 36/64 Rice under agreed specifications for Indian Rice (Non-Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "IR 36/64 Rice | Bridgewares",
+              "seoDescription": "IR 36/64 Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/rice/non-basmati-rice/ir-36-64-rice.webp"
+            },
+            {
+              "slug": "ir-8-rice",
+              "title": "IR 8 Rice",
+              "shortDescription": "IR 8 Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports IR 8 Rice under agreed specifications for Indian Rice (Non-Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "IR 8 Rice | Bridgewares",
+              "seoDescription": "IR 8 Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/rice/non-basmati-rice/ir-8-rice.webp"
+            },
+            {
+              "slug": "pr-11-rice",
+              "title": "PR 11 Rice",
+              "shortDescription": "PR 11 Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports PR 11 Rice under agreed specifications for Indian Rice (Non-Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "PR 11 Rice | Bridgewares",
+              "seoDescription": "PR 11 Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/rice/non-basmati-rice/pr-11-rice.webp"
+            },
+            {
+              "slug": "sharbati-rice",
+              "title": "Sharbati Rice",
+              "shortDescription": "Sharbati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sharbati Rice under agreed specifications for Indian Rice (Non-Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sharbati Rice | Bridgewares",
+              "seoDescription": "Sharbati Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/rice/non-basmati-rice/sharbati-rice.webp"
+            },
+            {
+              "slug": "sona-masoori-rice",
+              "title": "Sona Masoori Rice",
+              "shortDescription": "Sona Masoori Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sona Masoori Rice under agreed specifications for Indian Rice (Non-Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sona Masoori Rice | Bridgewares",
+              "seoDescription": "Sona Masoori Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/rice/non-basmati-rice/sona-masoori-rice.webp"
+            },
+            {
+              "slug": "sugandha-rice",
+              "title": "Sugandha Rice",
+              "shortDescription": "Sugandha Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sugandha Rice under agreed specifications for Indian Rice (Non-Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sugandha Rice | Bridgewares",
+              "seoDescription": "Sugandha Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/rice/non-basmati-rice/sugandha-rice.webp"
+            },
+            {
+              "slug": "swarna-rice",
+              "title": "Swarna Rice",
+              "shortDescription": "Swarna Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Swarna Rice under agreed specifications for Indian Rice (Non-Basmati Rice). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Swarna Rice | Bridgewares",
+              "seoDescription": "Swarna Rice — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/rice/non-basmati-rice/swarna-rice.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spices",
+      "title": "Indian Spices",
+      "shortDescription": "Indian Spices — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Indian Spices under agreed specifications for Indian Spices. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "mixed-spices",
+          "title": "Mixed Spices",
+          "shortDescription": "Mixed Spices — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Mixed Spices under agreed specifications for Indian Spices. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "curry-powder",
+              "title": "Curry Powder",
+              "shortDescription": "Curry Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Curry Powder under agreed specifications for Indian Spices (Mixed Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Curry Powder | Bridgewares",
+              "seoDescription": "Curry Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/mixed-spices/curry-powder.webp"
+            },
+            {
+              "slug": "dry-mango-powder",
+              "title": "Dry Mango Powder",
+              "shortDescription": "Dry Mango Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Dry Mango Powder under agreed specifications for Indian Spices (Mixed Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Dry Mango Powder | Bridgewares",
+              "seoDescription": "Dry Mango Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes",
+              "image": "/images/products/spices/mixed-spices/dry-mango-powder.webp"
+            }
+          ]
+        },
+        {
+          "slug": "powdered-spices",
+          "title": "Powdered Spices",
+          "shortDescription": "Powdered Spices — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Powdered Spices under agreed specifications for Indian Spices. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "coriander-powder",
+              "title": "Coriander Powder",
+              "shortDescription": "Coriander Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Coriander Powder under agreed specifications for Indian Spices (Powdered Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Coriander Powder | Bridgewares",
+              "seoDescription": "Coriander Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes",
+              "image": "/images/products/spices/powdered-spices/coriander-powder.webp"
+            },
+            {
+              "slug": "cumin-powder",
+              "title": "Cumin Powder",
+              "shortDescription": "Cumin Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Cumin Powder under agreed specifications for Indian Spices (Powdered Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Cumin Powder | Bridgewares",
+              "seoDescription": "Cumin Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/powdered-spices/cumin-powder.webp"
+            },
+            {
+              "slug": "ginger-powder",
+              "title": "Ginger Powder",
+              "shortDescription": "Ginger Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Ginger Powder under agreed specifications for Indian Spices (Powdered Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Ginger Powder | Bridgewares",
+              "seoDescription": "Ginger Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/powdered-spices/ginger-powder.webp"
+            },
+            {
+              "slug": "red-chilli-powder",
+              "title": "Red Chilli Powder",
+              "shortDescription": "Red Chilli Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Red Chilli Powder under agreed specifications for Indian Spices (Powdered Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Red Chilli Powder | Bridgewares",
+              "seoDescription": "Red Chilli Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programme",
+              "image": "/images/products/spices/powdered-spices/red-chilli-powder.webp"
+            },
+            {
+              "slug": "turmeric-powder",
+              "title": "Turmeric Powder",
+              "shortDescription": "Turmeric Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Turmeric Powder under agreed specifications for Indian Spices (Powdered Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Turmeric Powder | Bridgewares",
+              "seoDescription": "Turmeric Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/powdered-spices/turmeric-powder.webp"
+            }
+          ]
+        },
+        {
+          "slug": "whole-spices",
+          "title": "Whole Spices",
+          "shortDescription": "Whole Spices — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Whole Spices under agreed specifications for Indian Spices. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "bay-leaf",
+              "title": "Bay Leaf",
+              "shortDescription": "Bay Leaf — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Bay Leaf under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Bay Leaf | Bridgewares",
+              "seoDescription": "Bay Leaf — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/bay-leaf.webp"
+            },
+            {
+              "slug": "bishops-weed",
+              "title": "Bishop's Weed",
+              "shortDescription": "Bishop's Weed — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Bishop's Weed under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Bishop's Weed | Bridgewares",
+              "seoDescription": "Bishop's Weed — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/bishops-weed.webp"
+            },
+            {
+              "slug": "black-pepper",
+              "title": "Black Pepper",
+              "shortDescription": "Black Pepper — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Black Pepper under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Black Pepper | Bridgewares",
+              "seoDescription": "Black Pepper — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/black-pepper.webp"
+            },
+            {
+              "slug": "cardamom",
+              "title": "Cardamom",
+              "shortDescription": "Cardamom — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Cardamom under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Cardamom | Bridgewares",
+              "seoDescription": "Cardamom — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/cardamom.webp"
+            },
+            {
+              "slug": "celery-seeds",
+              "title": "Celery Seeds",
+              "shortDescription": "Celery Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Celery Seeds under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Celery Seeds | Bridgewares",
+              "seoDescription": "Celery Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/celery-seeds.webp"
+            },
+            {
+              "slug": "clove",
+              "title": "Clove",
+              "shortDescription": "Clove — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Clove under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Clove | Bridgewares",
+              "seoDescription": "Clove — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/clove.webp"
+            },
+            {
+              "slug": "coriander-seeds",
+              "title": "Coriander Seeds",
+              "shortDescription": "Coriander Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Coriander Seeds under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Coriander Seeds | Bridgewares",
+              "seoDescription": "Coriander Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/coriander-seeds.webp"
+            },
+            {
+              "slug": "cumin-seeds",
+              "title": "Cumin Seeds",
+              "shortDescription": "Cumin Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Cumin Seeds under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Cumin Seeds | Bridgewares",
+              "seoDescription": "Cumin Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/cumin-seeds.webp"
+            },
+            {
+              "slug": "dill-seeds",
+              "title": "Dill Seeds",
+              "shortDescription": "Dill Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Dill Seeds under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Dill Seeds | Bridgewares",
+              "seoDescription": "Dill Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/dill-seeds.webp"
+            },
+            {
+              "slug": "dry-ginger",
+              "title": "Dry Ginger",
+              "shortDescription": "Dry Ginger — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Dry Ginger under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Dry Ginger | Bridgewares",
+              "seoDescription": "Dry Ginger — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/dry-ginger.webp"
+            },
+            {
+              "slug": "fennel-seeds",
+              "title": "Fennel Seeds",
+              "shortDescription": "Fennel Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Fennel Seeds under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Fennel Seeds | Bridgewares",
+              "seoDescription": "Fennel Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/fennel-seeds.webp"
+            },
+            {
+              "slug": "fenugreek",
+              "title": "Fenugreek",
+              "shortDescription": "Fenugreek — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Fenugreek under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Fenugreek | Bridgewares",
+              "seoDescription": "Fenugreek — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/fenugreek.webp"
+            },
+            {
+              "slug": "nigella-seeds",
+              "title": "Nigella Seeds",
+              "shortDescription": "Nigella Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Nigella Seeds under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Nigella Seeds | Bridgewares",
+              "seoDescription": "Nigella Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/nigella-seeds.webp"
+            },
+            {
+              "slug": "star-anise",
+              "title": "Star Anise",
+              "shortDescription": "Star Anise — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Star Anise under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Star Anise | Bridgewares",
+              "seoDescription": "Star Anise — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/star-anise.webp"
+            },
+            {
+              "slug": "tamarind",
+              "title": "Tamarind",
+              "shortDescription": "Tamarind — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Tamarind under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Tamarind | Bridgewares",
+              "seoDescription": "Tamarind — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/tamarind.webp"
+            },
+            {
+              "slug": "turmeric",
+              "title": "Turmeric Finger",
+              "shortDescription": "Turmeric Finger — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Turmeric Finger under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Turmeric Finger | Bridgewares",
+              "seoDescription": "Turmeric Finger — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/turmeric.webp"
+            },
+            {
+              "slug": "whole-red-chilli",
+              "title": "Red Chilli",
+              "shortDescription": "Red Chilli — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Red Chilli under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Red Chilli | Bridgewares",
+              "seoDescription": "Red Chilli — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/spices/whole-spices/whole-red-chilli.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oil-seeds",
+      "title": "Oil Seeds",
+      "shortDescription": "Oil Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Oil Seeds under agreed specifications for Oil Seeds. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "groundnuts",
+          "title": "Groundnuts",
+          "shortDescription": "Groundnuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Groundnuts under agreed specifications for Oil Seeds. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "blanched-peanuts",
+              "title": "Blanched Peanuts",
+              "shortDescription": "Blanched Peanuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Blanched Peanuts under agreed specifications for Oil Seeds (Groundnuts). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Blanched Peanuts | Bridgewares",
+              "seoDescription": "Blanched Peanuts — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes",
+              "image": "/images/products/oil-seeds/groundnuts/blanched-peanuts.webp"
+            },
+            {
+              "slug": "peanut-bold",
+              "title": "Peanut Bold",
+              "shortDescription": "Peanut Bold — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Peanut Bold under agreed specifications for Oil Seeds (Groundnuts). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Peanut Bold | Bridgewares",
+              "seoDescription": "Peanut Bold — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/groundnuts/peanut-bold.webp"
+            },
+            {
+              "slug": "peanut-java",
+              "title": "Peanut Java",
+              "shortDescription": "Peanut Java — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Peanut Java under agreed specifications for Oil Seeds (Groundnuts). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Peanut Java | Bridgewares",
+              "seoDescription": "Peanut Java — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/groundnuts/peanut-java.webp"
+            },
+            {
+              "slug": "peanut-tj",
+              "title": "Peanut TJ",
+              "shortDescription": "Peanut TJ — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Peanut TJ under agreed specifications for Oil Seeds (Groundnuts). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Peanut TJ | Bridgewares",
+              "seoDescription": "Peanut TJ — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/groundnuts/peanut-tj.webp"
+            }
+          ]
+        },
+        {
+          "slug": "other-oil-seeds",
+          "title": "Other Oil Seeds",
+          "shortDescription": "Other Oil Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Other Oil Seeds under agreed specifications for Oil Seeds. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "desiccated-coconut",
+              "title": "Desiccated Coconut",
+              "shortDescription": "Desiccated Coconut — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Desiccated Coconut under agreed specifications for Oil Seeds (Other Oil Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Desiccated Coconut | Bridgewares",
+              "seoDescription": "Desiccated Coconut — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programm",
+              "image": "/images/products/oil-seeds/other-oil-seeds/desiccated-coconut.webp"
+            },
+            {
+              "slug": "mustard-seeds",
+              "title": "Mustard Seeds",
+              "shortDescription": "Mustard Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Mustard Seeds under agreed specifications for Oil Seeds (Other Oil Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Mustard Seeds | Bridgewares",
+              "seoDescription": "Mustard Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/other-oil-seeds/mustard-seeds.webp"
+            },
+            {
+              "slug": "niger-seeds",
+              "title": "Niger Seeds",
+              "shortDescription": "Niger Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Niger Seeds under agreed specifications for Oil Seeds (Other Oil Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Niger Seeds | Bridgewares",
+              "seoDescription": "Niger Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/other-oil-seeds/niger-seeds.webp"
+            },
+            {
+              "slug": "safflower-seeds",
+              "title": "Safflower Seeds",
+              "shortDescription": "Safflower Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Safflower Seeds under agreed specifications for Oil Seeds (Other Oil Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Safflower Seeds | Bridgewares",
+              "seoDescription": "Safflower Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/other-oil-seeds/safflower-seeds.webp"
+            },
+            {
+              "slug": "sesbania-seeds",
+              "title": "Sesbania Seeds",
+              "shortDescription": "Sesbania Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sesbania Seeds under agreed specifications for Oil Seeds (Other Oil Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sesbania Seeds | Bridgewares",
+              "seoDescription": "Sesbania Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/other-oil-seeds/sesbania-seeds.webp"
+            },
+            {
+              "slug": "sunflower-seeds",
+              "title": "Sunflower Seeds",
+              "shortDescription": "Sunflower Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Sunflower Seeds under agreed specifications for Oil Seeds (Other Oil Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Sunflower Seeds | Bridgewares",
+              "seoDescription": "Sunflower Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/other-oil-seeds/sunflower-seeds.webp"
+            }
+          ]
+        },
+        {
+          "slug": "sesame-seeds",
+          "title": "Sesame Seeds",
+          "shortDescription": "Sesame Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Sesame Seeds under agreed specifications for Oil Seeds. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "black-sesame",
+              "title": "Black Sesame",
+              "shortDescription": "Black Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Black Sesame under agreed specifications for Oil Seeds (Sesame Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Black Sesame | Bridgewares",
+              "seoDescription": "Black Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/sesame-seeds/black-sesame.webp"
+            },
+            {
+              "slug": "golden-sesame",
+              "title": "Golden Sesame",
+              "shortDescription": "Golden Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Golden Sesame under agreed specifications for Oil Seeds (Sesame Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Golden Sesame | Bridgewares",
+              "seoDescription": "Golden Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/sesame-seeds/golden-sesame.webp"
+            },
+            {
+              "slug": "hulled-sesame",
+              "title": "Hulled Sesame",
+              "shortDescription": "Hulled Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Hulled Sesame under agreed specifications for Oil Seeds (Sesame Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Hulled Sesame | Bridgewares",
+              "seoDescription": "Hulled Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/sesame-seeds/hulled-sesame.webp"
+            },
+            {
+              "slug": "natural-sesame",
+              "title": "Natural Sesame",
+              "shortDescription": "Natural Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Natural Sesame under agreed specifications for Oil Seeds (Sesame Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Natural Sesame | Bridgewares",
+              "seoDescription": "Natural Sesame — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/oil-seeds/sesame-seeds/natural-sesame.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pulses",
+      "title": "Pulses",
+      "shortDescription": "Pulses — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+      "longDescription": "Bridgewares sources and exports Pulses under agreed specifications for Pulses. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "split-pulses",
+          "title": "Split Pulses",
+          "shortDescription": "Split Pulses — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Split Pulses under agreed specifications for Pulses. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "chana-dal",
+              "title": "Chana Dal",
+              "shortDescription": "Chana Dal — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Chana Dal under agreed specifications for Pulses (Split Pulses). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Chana Dal | Bridgewares",
+              "seoDescription": "Chana Dal — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/pulses/split-pulses/chana-dal.webp"
+            },
+            {
+              "slug": "moong-dal",
+              "title": "Moong Dal",
+              "shortDescription": "Moong Dal — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Moong Dal under agreed specifications for Pulses (Split Pulses). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Moong Dal | Bridgewares",
+              "seoDescription": "Moong Dal — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/pulses/split-pulses/moong-dal.webp"
+            },
+            {
+              "slug": "toor-dal",
+              "title": "Toor Dal",
+              "shortDescription": "Toor Dal — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Toor Dal under agreed specifications for Pulses (Split Pulses). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Toor Dal | Bridgewares",
+              "seoDescription": "Toor Dal — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/pulses/split-pulses/toor-dal.webp"
+            }
+          ]
+        },
+        {
+          "slug": "whole-pulses",
+          "title": "Whole Pulses",
+          "shortDescription": "Whole Pulses — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+          "longDescription": "Bridgewares sources and exports Whole Pulses under agreed specifications for Pulses. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "products": [
+            {
+              "slug": "chick-peas",
+              "title": "Chick Peas",
+              "shortDescription": "Chick Peas — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "longDescription": "Bridgewares sources and exports Chick Peas under agreed specifications for Pulses (Whole Pulses). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+              "seoTitle": "Chick Peas | Bridgewares",
+              "seoDescription": "Chick Peas — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
+              "image": "/images/products/pulses/whole-pulses/chick-peas.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "metal",
+      "title": "Metal Scrap",
+      "image": "/favicon.svg",
+      "shortDescription": "Metal Scrap — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+      "longDescription": "Bridgewares sources and exports Metal Scrap under agreed specifications for industrial buyers. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+      "subcategories": [
+        {
+          "slug": "hms1",
+          "title": "HMS 1",
+          "shortDescription": "HMS 1 — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+          "longDescription": "Bridgewares sources and exports HMS 1 under agreed specifications for Metal Scrap. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+          "products": [
+            {
+              "slug": "hms-1",
+              "title": "HMS 1",
+              "shortDescription": "HMS 1 — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "longDescription": "Bridgewares sources and exports HMS 1 under agreed specifications for Metal Scrap (HMS 1). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+              "seoTitle": "HMS 1 | Bridgewares",
+              "seoDescription": "HMS 1 — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "image": "/images/products/metal/hms1/hms-1.webp"
+            }
+          ]
+        },
+        {
+          "slug": "hms2",
+          "title": "HMS 2",
+          "shortDescription": "HMS 2 — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+          "longDescription": "Bridgewares sources and exports HMS 2 under agreed specifications for Metal Scrap. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+          "products": [
+            {
+              "slug": "hms-2",
+              "title": "HMS 2",
+              "shortDescription": "HMS 2 — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "longDescription": "Bridgewares sources and exports HMS 2 under agreed specifications for Metal Scrap (HMS 2). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+              "seoTitle": "HMS 2 | Bridgewares",
+              "seoDescription": "HMS 2 — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "image": "/images/products/metal/hms2/hms-2.webp"
+            }
+          ]
+        },
+        {
+          "slug": "mix",
+          "title": "HMS 1 & 2 Mix (80:20)",
+          "shortDescription": "HMS 1 & 2 Mix (80:20) — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+          "longDescription": "Bridgewares sources and exports HMS 1 & 2 Mix (80:20) under agreed specifications for Metal Scrap. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+          "products": [
+            {
+              "slug": "hms-1-2-mix-80-20",
+              "title": "HMS 1 & 2 Mix (80:20)",
+              "shortDescription": "HMS 1 & 2 Mix (80:20) — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "longDescription": "Bridgewares sources and exports HMS 1 & 2 Mix (80:20) under agreed specifications for Metal Scrap (HMS 1 & 2 Mix (80:20)). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+              "seoTitle": "HMS 1 & 2 Mix (80:20) | Bridgewares",
+              "seoDescription": "HMS 1 & 2 Mix (80:20) — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "image": "/images/products/metal/mix/hms-1-2-mix-80-20.webp"
+            }
+          ]
+        },
+        {
+          "slug": "shredded",
+          "title": "Shredded Scrap",
+          "shortDescription": "Shredded Scrap — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+          "longDescription": "Bridgewares sources and exports Shredded Scrap under agreed specifications for Metal Scrap. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+          "products": [
+            {
+              "slug": "shredded-scrap",
+              "title": "Shredded Scrap",
+              "shortDescription": "Shredded Scrap — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "longDescription": "Bridgewares sources and exports Shredded Scrap under agreed specifications for Metal Scrap (Shredded Scrap). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packing, and MOQ.",
+              "seoTitle": "Shredded Scrap | Bridgewares",
+              "seoDescription": "Shredded Scrap — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export and industrial programmes.",
+              "image": "/images/products/metal/shredded/shredded-scrap.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

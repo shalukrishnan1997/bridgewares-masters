@@ -1,0 +1,97 @@
+---
+import '../../../styles/global.css';
+import CatalogLayout from '../../../layouts/CatalogLayout.astro';
+import Breadcrumbs from '../../../components/catalog/Breadcrumbs.astro';
+import SubcategoryCardGrid from '../../../components/react/SubcategoryCardGrid.tsx';
+import {
+  getCategories,
+  getCategory,
+  getNavTree,
+  breadcrumbsForCategory,
+  getCategoryCoverImage,
+  getSubcategoryCoverImage,
+} from '../../../data/catalog/index';
+import categorySupplyNotes from '../../../data/site/category-supply-notes.json';
+import { getCatalogImageUrl } from '../../../lib/catalog-image-url';
+import { breadcrumbStructuredData } from '../../../lib/breadcrumb-jsonld';
+
+export function getStaticPaths() {
+  return getCategories().map((c) => ({
+    params: { category: c.slug },
+  }));
+}
+
+const { category: categorySlug } = Astro.params;
+const category = getCategory(categorySlug!);
+if (!category) return Astro.redirect('/products');
+
+const navTree = getNavTree();
+const title = `${category.title} | Bridgewares`;
+const description = category.shortDescription;
+const crumbs = breadcrumbsForCategory(category);
+const ogImage = getCategoryCoverImage(category);
+
+const subcategoryItems = await Promise.all(
+  category.subcategories.map(async (sub) => ({
+    href: `/products/${category.slug}/${sub.slug}`,
+    title: sub.title,
+    shortDescription: sub.shortDescription,
+    productCount: sub.products.length,
+    cover:
+      (await getCatalogImageUrl(getSubcategoryCoverImage(sub), 720)) ?? null,
+  }))
+);
+
+const supplyNotes =
+  categorySupplyNotes[category.slug as keyof typeof categorySupplyNotes];
+
+const breadcrumbList = breadcrumbStructuredData(
+  Astro.url.origin,
+  crumbs.map((c) => ({ name: c.label, path: c.href }))
+);
+
+const categoryQuoteQs = new URLSearchParams({
+  product: `${category.title} (category enquiry)`,
+}).toString();
+---
+
+<CatalogLayout {title} {description} image={ogImage} {navTree} {breadcrumbList}>
+  <main class="pt-24 lg:pt-28 pb-20">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumbs items={crumbs} />
+      <SubcategoryCardGrid
+        client:visible
+        title={category.title}
+        longDescription={category.longDescription}
+        items={subcategoryItems}
+      />
+
+      {
+        supplyNotes && supplyNotes.length > 0 && (
+          <section
+            class="mt-16 rounded-2xl border border-teal-900/15 bg-teal-50/40 px-6 py-8 sm:px-8"
+            aria-labelledby="supply-snapshot-heading"
+          >
+            <h2
+              id="supply-snapshot-heading"
+              class="text-sm font-semibold uppercase tracking-wider text-teal-900"
+            >
+              How we supply this category
+            </h2>
+            <ul class="mt-4 list-disc space-y-2 pl-5 text-stone-700">
+              {supplyNotes.map((line) => (
+                <li>{line}</li>
+              ))}
+            </ul>
+            <a
+              href={`/request-quote?${categoryQuoteQs}`}
+              class="mt-6 inline-flex text-sm font-semibold text-teal-900 underline-offset-4 hover:underline"
+            >
+              Request a quote for this range →
+            </a>
+          </section>
+        )
+      }
+    </div>
+  </main>
+</CatalogLayout>

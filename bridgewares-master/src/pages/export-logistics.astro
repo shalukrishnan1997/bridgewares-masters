@@ -1,0 +1,94 @@
+---
+import CatalogLayout from '../layouts/CatalogLayout.astro';
+import { getNavTree } from '../data/catalog/index';
+import { breadcrumbStructuredData } from '../lib/breadcrumb-jsonld';
+import '../styles/global.css';
+
+const navTree = getNavTree();
+const title = 'Export & logistics | Bridgewares';
+const description =
+  'MOQ, packing, documentation, and shipping mechanics for B2B agro commodity programmes — outlined at a high level; exact terms are agreed per contract.';
+
+const breadcrumbList = breadcrumbStructuredData(Astro.url.origin, [
+  { name: 'Home', path: '/' },
+  { name: 'Export & logistics', path: '/export-logistics' },
+]);
+---
+
+<CatalogLayout {title} {description} {navTree} {breadcrumbList}>
+  <main class="border-b border-stone-200 bg-white pb-20 pt-24 lg:pt-28">
+    <div class="container mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-800">
+        Operations
+      </p>
+      <h1
+        class="mt-3 font-display text-4xl font-normal text-stone-900 md:text-5xl"
+      >
+        Export & logistics
+      </h1>
+      <p class="mt-6 text-lg leading-relaxed text-stone-600">
+        The following is typical for <strong class="text-stone-800"
+          >B2B bulk</strong
+        > programmes. Your contract may differ — we confirm incoterms, port, and
+        documents when you share product, grade, and destination.
+      </p>
+
+      <section class="mt-12 space-y-8">
+        <div>
+          <h2 class="font-display text-xl text-stone-900">
+            Minimum orders (MOQ)
+          </h2>
+          <p class="mt-3 text-stone-600 leading-relaxed">
+            Many lines are quoted on a <strong class="text-stone-800"
+              >per-container</strong
+            > basis (often 20ft FCL equivalents, depending on product density and
+            packing). Smaller trial lots may be possible for qualified buyers — ask
+            with your target volume.
+          </p>
+        </div>
+        <div>
+          <h2 class="font-display text-xl text-stone-900">Packing & loading</h2>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-stone-600">
+            <li>
+              Bulk bags, totes, and retail-ready formats where volumes and
+              regulations allow.
+            </li>
+            <li>
+              Private label and artwork timelines agreed during qualification.
+            </li>
+            <li>
+              Port of loading and stuffing aligned to your forwarder&rsquo;s
+              requirements.
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="font-display text-xl text-stone-900">Documentation</h2>
+          <p class="mt-3 text-stone-600 leading-relaxed">
+            Commercial invoice, packing list, bill of lading / airway bill,
+            certificate of origin, and phytosanitary or health certificates are
+            provided <strong class="text-stone-800">when applicable</strong> to the
+            product and destination. COA and third-party inspection can be arranged
+            where agreed.
+          </p>
+        </div>
+        <div>
+          <h2 class="font-display text-xl text-stone-900">
+            Incoterms & insurance
+          </h2>
+          <p class="mt-3 text-stone-600 leading-relaxed">
+            FOB, CIF, CFR, and other terms are discussed with your logistics
+            partner. We align to what your market and bank require.
+          </p>
+        </div>
+      </section>
+
+      <a
+        href="/request-quote"
+        class="mt-12 inline-flex rounded-full bg-teal-900 px-8 py-3.5 text-sm font-semibold text-white hover:bg-teal-800"
+      >
+        Start an enquiry
+      </a>
+    </div>
+  </main>
+</CatalogLayout>
