@@ -37,8 +37,9 @@ const subcategoryItems = await Promise.all(
     title: sub.title,
     shortDescription: sub.shortDescription,
     productCount: sub.products.length,
-    cover:
-      (await getCatalogImageUrl(getSubcategoryCoverImage(sub), 720)) ?? null,
+    cover: sub.listingCoverPlaceholder
+      ? null
+      : (await getCatalogImageUrl(getSubcategoryCoverImage(sub), 720)) ?? null,
   }))
 );
 

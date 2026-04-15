@@ -4,6 +4,7 @@ import CatalogLayout from '../../../../layouts/CatalogLayout.astro';
 import Breadcrumbs from '../../../../components/catalog/Breadcrumbs.astro';
 import ProductCard from '../../../../components/catalog/ProductCard.astro';
 import CatalogImage from '../../../../components/catalog/CatalogImage.astro';
+import ProductImagePlaceholder from '../../../../components/catalog/ProductImagePlaceholder.astro';
 import ProductExportAside from '../../../../components/react/ProductExportAside.tsx';
 import {
   getCategories,
@@ -51,9 +52,10 @@ const crumbs = breadcrumbsForProduct(cat, sub, product);
 
 const related = sub.products.filter((p) => p.slug !== product.slug).slice(0, 6);
 
-const productImageAbsolute =
-  (await getCatalogImageAbsoluteUrl(product.image, 1200, Astro.site)) ??
-  (Astro.site ? new URL(product.image, Astro.site).href : product.image);
+const productImageAbsolute = product.image
+  ? ((await getCatalogImageAbsoluteUrl(product.image, 1200, Astro.site)) ??
+    (Astro.site ? new URL(product.image, Astro.site).href : product.image))
+  : undefined;
 
 const siteBase = (Astro.site?.href ?? 'https://bridgewares.com/').replace(
   /\/$/,
@@ -65,7 +67,7 @@ const productSchema = {
   '@type': 'Product',
   name: product.title,
   description: product.shortDescription,
-  image: productImageAbsolute,
+  ...(productImageAbsolute ? { image: productImageAbsolute } : {}),
   brand: { '@type': 'Brand', name: 'Bridgewares' },
   offers: {
     '@type': 'Offer',
@@ -94,7 +96,7 @@ const quoteHref = `/request-quote?${productQuoteQs}`;
 <CatalogLayout
   title={title}
   description={description}
-  image={product.image}
+  image={product.image || undefined}
   navTree={navTree}
   structuredData={productSchema}
   breadcrumbList={breadcrumbList}
@@ -110,17 +112,25 @@ const quoteHref = `/request-quote?${productQuoteQs}`;
             class="overflow-hidden rounded-2xl border border-stone-200 bg-stone-100 shadow-sm"
           >
             <div class="aspect-square w-full">
-              <CatalogImage
-                catalogPath={product.image}
-                alt={product.title}
-                widths={[640, 960, 1280]}
-                sizes="(max-width: 1024px) 100vw, 60vw"
-                class="h-full w-full object-contain"
-                loading="eager"
-                width={1280}
-                height={1280}
-                fetchpriority="high"
-              />
+              {
+                product.image ? (
+                  <CatalogImage
+                    catalogPath={product.image}
+                    alt={product.title}
+                    widths={[640, 960, 1280]}
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    class="h-full w-full object-contain"
+                    loading="eager"
+                    width={1280}
+                    height={1280}
+                    fetchpriority="high"
+                  />
+                ) : (
+                  <ProductImagePlaceholder
+                    label={`${product.title} — image coming soon`}
+                  />
+                )
+              }
             </div>
           </div>
           <h1

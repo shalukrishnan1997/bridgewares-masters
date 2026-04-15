@@ -429,7 +429,7 @@
               "longDescription": "Bridgewares sources and exports Ashwagandha under agreed specifications for Crude Drugs (Roots). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Ashwagandha | Bridgewares",
               "seoDescription": "Ashwagandha — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/herbs/roots-rhizomes/ashwagandha.webp"
+              "image": ""
             },
             {
               "slug": "galangal-root",
@@ -527,7 +527,7 @@
               "longDescription": "Bridgewares sources and exports Harmal Seeds under agreed specifications for Crude Drugs (Seeds). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Harmal Seeds | Bridgewares",
               "seoDescription": "Harmal Seeds — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/herbs/seeds/harmal-seeds.webp"
+              "image": ""
             },
             {
               "slug": "helim-seeds",
@@ -805,6 +805,7 @@
           "title": "Food Colours",
           "shortDescription": "Food Colours — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
           "longDescription": "Bridgewares sources and exports Food Colours under agreed specifications for Food Chemicals. We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
+          "listingCoverPlaceholder": true,
           "products": [
             {
               "slug": "acid-blue",
@@ -813,7 +814,7 @@
               "longDescription": "Bridgewares sources and exports Acid Blue under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Acid Blue | Bridgewares",
               "seoDescription": "Acid Blue — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/acid-blue.webp"
+              "image": ""
             },
             {
               "slug": "acid-re",
@@ -822,7 +823,7 @@
               "longDescription": "Bridgewares sources and exports Acid Red under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Acid Red | Bridgewares",
               "seoDescription": "Acid Red — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/acid-re.webp"
+              "image": ""
             },
             {
               "slug": "auramine",
@@ -831,7 +832,7 @@
               "longDescription": "Bridgewares sources and exports Auramine under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Auramine | Bridgewares",
               "seoDescription": "Auramine — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/auramine.webp"
+              "image": ""
             },
             {
               "slug": "crocein",
@@ -840,7 +841,7 @@
               "longDescription": "Bridgewares sources and exports Crocein under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Crocein | Bridgewares",
               "seoDescription": "Crocein — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/crocein.webp"
+              "image": ""
             },
             {
               "slug": "direct-black",
@@ -849,7 +850,7 @@
               "longDescription": "Bridgewares sources and exports Direct Black under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Direct Black | Bridgewares",
               "seoDescription": "Direct Black — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/direct-black.webp"
+              "image": ""
             },
             {
               "slug": "fast-violet",
@@ -858,7 +859,7 @@
               "longDescription": "Bridgewares sources and exports Fast Violet under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Fast Violet | Bridgewares",
               "seoDescription": "Fast Violet — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/fast-violet.webp"
+              "image": ""
             },
             {
               "slug": "methylene-blue",
@@ -867,7 +868,7 @@
               "longDescription": "Bridgewares sources and exports Methylene Blue under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Methylene Blue | Bridgewares",
               "seoDescription": "Methylene Blue — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/methylene-blue.webp"
+              "image": ""
             },
             {
               "slug": "ponceua-4r",
@@ -876,7 +877,7 @@
               "longDescription": "Bridgewares sources and exports Ponceua 4R under agreed specifications for Food Chemicals (Food Colours). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Ponceua 4R | Bridgewares",
               "seoDescription": "Ponceua 4R — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/food-chemicals/food-colors/ponceua-4r.webp"
+              "image": ""
             }
           ]
         },
@@ -1112,7 +1113,7 @@
               "longDescription": "Bridgewares sources and exports Dry Mango Powder under agreed specifications for Indian Spices (Mixed Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Dry Mango Powder | Bridgewares",
               "seoDescription": "Dry Mango Powder — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes",
-              "image": "/images/products/spices/mixed-spices/dry-mango-powder.webp"
+              "image": ""
             }
           ]
         },
@@ -1308,7 +1309,7 @@
               "longDescription": "Bridgewares sources and exports Tamarind under agreed specifications for Indian Spices (Whole Spices). We support containerised shipments, consistent quality parameters, and export documentation aligned to your destination market. Enquire for grades, packaging, and MOQ.",
               "seoTitle": "Tamarind | Bridgewares",
               "seoDescription": "Tamarind — supplied to buyer-defined grading, cleanliness, and documentation standards for bulk export, food manufacturing, and private-label programmes.",
-              "image": "/images/products/spices/whole-spices/tamarind.webp"
+              "image": ""
             },
             {
               "slug": "turmeric",

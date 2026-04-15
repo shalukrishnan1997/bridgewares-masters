@@ -4,6 +4,34 @@ import { DotPattern } from '@/components/ui/dot-pattern';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
 import { cn } from '@/lib/utils';
 
+function SubcategoryCoverPlaceholder({ label }: { label: string }) {
+  return (
+    <div
+      className="flex h-full min-h-[8rem] w-full items-center justify-center bg-gradient-to-br from-stone-200/90 to-stone-300/70 text-stone-500"
+      role="img"
+      aria-label={label}
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width={64}
+        height={64}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={1.25}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="opacity-55"
+        aria-hidden
+      >
+        <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+        <circle cx="9" cy="9" r="2" />
+        <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+      </svg>
+    </div>
+  );
+}
+
 export type SubcategoryCard = {
   href: string;
   title: string;
@@ -69,8 +97,8 @@ export default function SubcategoryCardGrid({
                   className="rounded-2xl"
                 />
               )}
-              {sub.cover ? (
-                <div className="relative z-[1] aspect-square overflow-hidden bg-stone-100">
+              <div className="relative z-[1] aspect-square overflow-hidden bg-stone-100">
+                {sub.cover ? (
                   <img
                     src={sub.cover}
                     alt={`${sub.title} — products in this export subcategory`}
@@ -80,8 +108,12 @@ export default function SubcategoryCardGrid({
                     loading="lazy"
                     decoding="async"
                   />
-                </div>
-              ) : null}
+                ) : (
+                  <SubcategoryCoverPlaceholder
+                    label={`${sub.title} — image coming soon`}
+                  />
+                )}
+              </div>
               <div className="relative z-[1] p-6">
                 <span className="font-display text-xl text-stone-900 group-hover:text-teal-900">
                   {sub.title}

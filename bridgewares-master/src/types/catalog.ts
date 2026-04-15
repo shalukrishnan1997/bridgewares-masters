@@ -14,6 +14,11 @@ export interface CatalogSubcategory {
   title: string;
   shortDescription: string;
   longDescription: string;
+  /**
+   * When true, the parent category page subcategory card shows a visual placeholder
+   * instead of the first product image.
+   */
+  listingCoverPlaceholder?: boolean;
   products: CatalogProduct[];
 }
 

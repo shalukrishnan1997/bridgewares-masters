@@ -1,5 +1,33 @@
 import { useMemo, useState } from 'react';
 
+function ProductMediaPlaceholder({ label }: { label: string }) {
+  return (
+    <div
+      className="flex h-full min-h-[8rem] w-full items-center justify-center bg-gradient-to-br from-stone-200/90 to-stone-300/70 text-stone-500"
+      role="img"
+      aria-label={label}
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width={64}
+        height={64}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={1.25}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="opacity-55"
+        aria-hidden
+      >
+        <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+        <circle cx="9" cy="9" r="2" />
+        <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+      </svg>
+    </div>
+  );
+}
+
 export type FilterProduct = {
   href: string;
   title: string;
@@ -59,8 +87,8 @@ export default function ProductFilter({
               href={p.href}
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-stone-200/80 bg-white shadow-sm ring-1 ring-stone-900/[0.04] transition-all duration-300 hover:border-teal-800/35 hover:shadow-lg hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2"
             >
-              {p.image ? (
-                <div className="relative aspect-square shrink-0 overflow-hidden bg-stone-100">
+              <div className="relative aspect-square shrink-0 overflow-hidden bg-stone-100">
+                {p.image ? (
                   <img
                     src={p.image}
                     alt={p.title}
@@ -71,8 +99,12 @@ export default function ProductFilter({
                     decoding="async"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 320px"
                   />
-                </div>
-              ) : null}
+                ) : (
+                  <ProductMediaPlaceholder
+                    label={`${p.title} — image coming soon`}
+                  />
+                )}
+              </div>
               <div className="flex flex-1 flex-col border-t border-stone-100/90 bg-white p-6">
                 <span className="font-display text-lg font-normal leading-snug text-stone-900 transition-colors group-hover:text-teal-900">
                   {p.title}

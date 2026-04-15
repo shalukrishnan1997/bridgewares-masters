@@ -128,7 +128,7 @@ export function getCategoryCoverImage(
 export function getSubcategoryCoverImage(
   sub: CatalogSubcategory
 ): string | undefined {
-  return sub.products[0]?.image;
+  return sub.products.find((p) => p.image)?.image;
 }
 
 /** One cover image per category, in catalogue order (for hero mosaic, etc.). */
